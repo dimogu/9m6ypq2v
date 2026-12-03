@@ -1,17 +1,19 @@
 {
-  "date": "2026-11-19",
+  "date": "2026-12-03",
   "env": {
     "env": "github-actions",
-    "run": "f4d78d8db70e",
+    "run": "390a3e59d649",
     "proxy": false,
-    "generated": "2026-11-19 01:44:40 UTC"
+    "generated": "2026-12-03 15:16:29 UTC"
   },
-  "passed": true,
-  "total": 98,
-  "ok": 98,
-  "failed": 0,
+  "passed": false,
+  "total": 101,
+  "ok": 100,
+  "failed": 1,
   "skipped": 0,
-  "hard_failed": [],
+  "hard_failed": [
+    "B57"
+  ],
   "checks": [
     {
       "id": "A01",
@@ -55,7 +57,7 @@
       "origin": "第六轮：图片被当 spider jar（352 站）",
       "title": "jar 不得指向确认是图片 / 网页的地址",
       "ok": true,
-      "detail": "0 个确认非 jar 的地址（4047 个媒体后缀的地址已核实内容是 jar）",
+      "detail": "0 个确认非 jar 的地址（4274 个媒体后缀的地址已核实内容是 jar）",
       "critical": true
     },
     {
@@ -73,7 +75,7 @@
       "origin": "第一轮：csp 爬虫节点没有 jar",
       "title": "csp 站点缺 jar 比例不超过 30%",
       "ok": true,
-      "detail": "0/3144 个 csp 站点缺 jar（上游本身可能没写，阈值 30%）",
+      "detail": "0/3267 个 csp 站点缺 jar（上游本身可能没写，阈值 30%）",
       "critical": true
     },
     {
@@ -253,7 +255,7 @@
       "origin": "每日保险丝结果",
       "title": "当日回归断言已通过",
       "ok": true,
-      "detail": "date=2026-11-19 / passed=True，49 项检查，失败 []",
+      "detail": "date=2026-12-03 / passed=True，49 项检查，失败 []",
       "critical": true
     },
     {
@@ -262,7 +264,7 @@
       "origin": "第十轮：误杀率 52% 证明单日判定不可信",
       "title": "quality.json 保留多日历史与抽样基线",
       "ok": true,
-      "detail": "多日历史 / 连败 / 抽样基线字段齐全（9 天）",
+      "detail": "多日历史 / 连败 / 抽样基线字段齐全（10 天）",
       "critical": true
     },
     {
@@ -298,7 +300,7 @@
       "origin": "本轮：tag 复用时指针 commit 写成当前 HEAD、与不可变 tag 不一致",
       "title": "stable.json 的 commit 指向 tag 实际提交",
       "ok": true,
-      "detail": "tag=stable-20261118 / 指针 commit=331448ae57 / tag 实际=331448ae57",
+      "detail": "tag=stable-20261119 / 指针 commit=1b3a72aa85 / tag 实际=1b3a72aa85",
       "critical": true
     },
     {
@@ -675,8 +677,8 @@
       "group": "构建链路",
       "origin": "2026-11-13 事故：TV app 一搜索就崩（对照实验锁定 csp_/jar 爬虫），且 10 份配置里 6 份没有置顶项 —— 断言只查全量版一份，42 项全过却漏检",
       "title": "置顶名单多档备用 + 逐份检查 + 零 jar 版不被污染",
-      "ok": true,
-      "detail": "10 份配置逐份有置顶 + 零 jar 版保持零 jar",
+      "ok": false,
+      "detail": "tvbox-stable7.json 重排后前 10 位仍无置顶项",
       "critical": true
     },
     {
@@ -821,6 +823,33 @@
       "title": "错标黑名单按路径匹配不误伤他台；精选条数超过 WANT 形成冗余",
       "ok": true,
       "detail": "hls/38 按路径拦截（换 IP 无效）、精选 6 条 > WANT=3 冗余",
+      "critical": true
+    },
+    {
+      "id": "B82",
+      "group": "构建链路",
+      "origin": "2026-12-03 用户发现健康页已停更 14 天：11-20 起每轮断言唯一失败项都是 tvbox-stable7.json 前 10 位没有置顶项——首选改名后系统自动切到另一条非凡并顶到第一档，断言却只认完整字面量，不发版又让历史快照不前进，形成死锁",
+      "title": "置顶判据认候补组关键词（硬阻断与阈值不变），不动筛选逻辑",
+      "ok": true,
+      "detail": "候补组切换后组关键词命中算置顶，字面量口径不变，无置顶仍硬拦",
+      "critical": true
+    },
+    {
+      "id": "B83",
+      "group": "构建链路",
+      "origin": "2026-12-03 停更修复后首轮发版，健康页结构校验把直播发现采纳的上游固定版本直链（raw.githubusercontent.com/.../<40hex>/...）误判为私有提交 SHA，卡在发布前最后一道门禁",
+      "title": "PROVENANCE 40hex 兜底只放行 http(s) URL 内的值，裸 SHA 仍拦",
+      "ok": true,
+      "detail": "URL 内 40hex 放行，裸提交 SHA / 裸文本仍硬拦",
+      "critical": true
+    },
+    {
+      "id": "B84",
+      "group": "构建链路",
+      "origin": "2026-12-03 停更修复后第二轮：live_audit_state_sane只盯状态里的 dead/bad_streak，把本轮没测到、残留旧计数的源误判成「已判死却没从 lives 剔除」，连续两轮硬拦发版",
+      "title": "淘汰判据与 live_audit.apply 同口径（streak + 本轮 health）",
+      "ok": true,
+      "detail": "淘汰闭环按本轮 health 对齐，旧 streak 不误拦",
       "critical": true
     },
     {
