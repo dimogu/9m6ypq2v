@@ -2,18 +2,16 @@
   "date": "2026-12-03",
   "env": {
     "env": "github-actions",
-    "run": "390a3e59d649",
+    "run": "7f1eae039b6d",
     "proxy": false,
-    "generated": "2026-12-03 15:16:29 UTC"
+    "generated": "2026-12-03 15:51:35 UTC"
   },
-  "passed": false,
+  "passed": true,
   "total": 101,
-  "ok": 100,
-  "failed": 1,
+  "ok": 101,
+  "failed": 0,
   "skipped": 0,
-  "hard_failed": [
-    "B57"
-  ],
+  "hard_failed": [],
   "checks": [
     {
       "id": "A01",
@@ -57,7 +55,7 @@
       "origin": "第六轮：图片被当 spider jar（352 站）",
       "title": "jar 不得指向确认是图片 / 网页的地址",
       "ok": true,
-      "detail": "0 个确认非 jar 的地址（4274 个媒体后缀的地址已核实内容是 jar）",
+      "detail": "0 个确认非 jar 的地址（4285 个媒体后缀的地址已核实内容是 jar）",
       "critical": true
     },
     {
@@ -264,7 +262,7 @@
       "origin": "第十轮：误杀率 52% 证明单日判定不可信",
       "title": "quality.json 保留多日历史与抽样基线",
       "ok": true,
-      "detail": "多日历史 / 连败 / 抽样基线字段齐全（10 天）",
+      "detail": "多日历史 / 连败 / 抽样基线字段齐全（11 天）",
       "critical": true
     },
     {
@@ -677,8 +675,8 @@
       "group": "构建链路",
       "origin": "2026-11-13 事故：TV app 一搜索就崩（对照实验锁定 csp_/jar 爬虫），且 10 份配置里 6 份没有置顶项 —— 断言只查全量版一份，42 项全过却漏检",
       "title": "置顶名单多档备用 + 逐份检查 + 零 jar 版不被污染",
-      "ok": false,
-      "detail": "tvbox-stable7.json 重排后前 10 位仍无置顶项",
+      "ok": true,
+      "detail": "10 份配置逐份有置顶 + 零 jar 版保持零 jar",
       "critical": true
     },
     {
