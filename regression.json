@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "env": {
     "env": "github-actions",
-    "run": "7f1eae039b6d",
+    "run": "0f349c162dd1",
     "proxy": false,
-    "generated": "2026-12-03 15:51:35 UTC"
+    "generated": "2026-12-04 12:12:52 UTC"
   },
   "passed": true,
-  "total": 101,
-  "ok": 101,
+  "total": 102,
+  "ok": 102,
   "failed": 0,
   "skipped": 0,
   "hard_failed": [],
@@ -55,7 +55,7 @@
       "origin": "第六轮：图片被当 spider jar（352 站）",
       "title": "jar 不得指向确认是图片 / 网页的地址",
       "ok": true,
-      "detail": "0 个确认非 jar 的地址（4285 个媒体后缀的地址已核实内容是 jar）",
+      "detail": "0 个确认非 jar 的地址（4070 个媒体后缀的地址已核实内容是 jar）",
       "critical": true
     },
     {
@@ -73,7 +73,7 @@
       "origin": "第一轮：csp 爬虫节点没有 jar",
       "title": "csp 站点缺 jar 比例不超过 30%",
       "ok": true,
-      "detail": "0/3267 个 csp 站点缺 jar（上游本身可能没写，阈值 30%）",
+      "detail": "0/3195 个 csp 站点缺 jar（上游本身可能没写，阈值 30%）",
       "critical": true
     },
     {
@@ -253,7 +253,7 @@
       "origin": "每日保险丝结果",
       "title": "当日回归断言已通过",
       "ok": true,
-      "detail": "date=2026-12-03 / passed=True，49 项检查，失败 []",
+      "detail": "date=2026-12-04 / passed=True，49 项检查，失败 []",
       "critical": true
     },
     {
@@ -848,6 +848,15 @@
       "title": "淘汰判据与 live_audit.apply 同口径（streak + 本轮 health）",
       "ok": true,
       "detail": "淘汰闭环按本轮 health 对齐，旧 streak 不误拦",
+      "critical": true
+    },
+    {
+      "id": "B85",
+      "group": "构建链路",
+      "origin": "2026-12-04 修好又坏：12-03 让断言认组关键词后，12-04 起 7 天筛选把 pins 和组关键词一条不剩全筛掉，前 10 再无置顶，连续 6 天硬拦不发版",
+      "title": "稳定版整份无置顶候选时按 pins 顺序补一条，只补一条不撞组约束，如实标注且不放宽筛选判据",
+      "ok": true,
+      "detail": "置顶全丢才补一条并如实标注，其余判据不变",
       "critical": true
     },
     {
