@@ -2,13 +2,13 @@
   "date": "2026-12-06",
   "env": {
     "env": "github-actions",
-    "run": "a707ec4c75f1",
+    "run": "68c59dd543b2",
     "proxy": false,
-    "generated": "2026-12-06 09:24:13 UTC"
+    "generated": "2026-12-06 12:09:50 UTC"
   },
   "passed": true,
-  "total": 103,
-  "ok": 103,
+  "total": 104,
+  "ok": 104,
   "failed": 0,
   "skipped": 0,
   "hard_failed": [],
@@ -55,7 +55,7 @@
       "origin": "第六轮：图片被当 spider jar（352 站）",
       "title": "jar 不得指向确认是图片 / 网页的地址",
       "ok": true,
-      "detail": "0 个确认非 jar 的地址（4156 个媒体后缀的地址已核实内容是 jar）",
+      "detail": "0 个确认非 jar 的地址（4164 个媒体后缀的地址已核实内容是 jar）",
       "critical": true
     },
     {
@@ -289,7 +289,7 @@
       "origin": "每轮交付前的基础检查",
       "title": "全部 scripts/*.py 可编译",
       "ok": true,
-      "detail": "39 个脚本全部编译通过",
+      "detail": "42 个脚本全部编译通过",
       "critical": true
     },
     {
@@ -866,6 +866,15 @@
       "title": "按两域名兜底清同源变体，保留 csp 森林影视站与番茄站，撤掉报错名字",
       "ok": true,
       "detail": "森林/辣椒按域名兜底命中（含同源变体），csp 森林影视站/番茄站/色猫零误伤，报错名字已撤",
+      "critical": true
+    },
+    {
+      "id": "B87",
+      "group": "构建链路",
+      "origin": "2026-12-06 借鉴 awesome-zhuiju-free 的四项机制",
+      "title": "受限与不可达分开记、Range 只取前 512 字节、坏输入前置报错、人工确认才收录",
+      "ok": true,
+      "detail": "三态分级/Range 探测/前置校验/人工审核流齐备，空白名单零影响且不绕过门禁",
       "critical": true
     },
     {
