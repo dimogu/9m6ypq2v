@@ -2,13 +2,13 @@
   "date": "2026-12-06",
   "env": {
     "env": "github-actions",
-    "run": "c302debc73ea",
+    "run": "89e8d9b6b2b6",
     "proxy": false,
-    "generated": "2026-12-06 01:53:08 UTC"
+    "generated": "2026-12-06 08:32:42 UTC"
   },
   "passed": true,
-  "total": 102,
-  "ok": 102,
+  "total": 103,
+  "ok": 103,
   "failed": 0,
   "skipped": 0,
   "hard_failed": [],
@@ -55,7 +55,7 @@
       "origin": "第六轮：图片被当 spider jar（352 站）",
       "title": "jar 不得指向确认是图片 / 网页的地址",
       "ok": true,
-      "detail": "0 个确认非 jar 的地址（4148 个媒体后缀的地址已核实内容是 jar）",
+      "detail": "0 个确认非 jar 的地址（4161 个媒体后缀的地址已核实内容是 jar）",
       "critical": true
     },
     {
@@ -262,7 +262,7 @@
       "origin": "第十轮：误杀率 52% 证明单日判定不可信",
       "title": "quality.json 保留多日历史与抽样基线",
       "ok": true,
-      "detail": "多日历史 / 连败 / 抽样基线字段齐全（13 天）",
+      "detail": "多日历史 / 连败 / 抽样基线字段齐全（14 天）",
       "critical": true
     },
     {
@@ -298,7 +298,7 @@
       "origin": "本轮：tag 复用时指针 commit 写成当前 HEAD、与不可变 tag 不一致",
       "title": "stable.json 的 commit 指向 tag 实际提交",
       "ok": true,
-      "detail": "tag=stable-20261205 / 指针 commit=d8110460dd / tag 实际=d8110460dd",
+      "detail": "tag=stable-20261206 / 指针 commit=774c8ca5b0 / tag 实际=774c8ca5b0",
       "critical": true
     },
     {
@@ -857,6 +857,15 @@
       "title": "稳定版整份无置顶候选时按 pins 顺序补一条，只补一条不撞组约束，如实标注且不放宽筛选判据",
       "ok": true,
       "detail": "置顶全丢才补一条并如实标注，其余判据不变",
+      "critical": true
+    },
+    {
+      "id": "B86",
+      "group": "构建链路",
+      "origin": "用户补报世界搜索/垃圾fq 两条成人链接，误删风险在裸「世界」和裸「fq」",
+      "title": "只按完整词组拉黑，命中两条成人链接且不误伤同名正常站",
+      "ok": true,
+      "detail": "世界搜索/垃圾fq 完整词组命中、大小写与 emoji 前缀覆盖，正常世界站/番茄站零误伤",
       "critical": true
     },
     {

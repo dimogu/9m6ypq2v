@@ -2,13 +2,13 @@
   "date": "2026-12-06",
   "env": {
     "env": "github-actions",
-    "run": "c302debc73ea",
+    "run": "89e8d9b6b2b6",
     "proxy": false,
-    "generated": "2026-12-06 01:53:08 UTC"
+    "generated": "2026-12-06 08:32:43 UTC"
   },
   "source": "github-actions",
-  "run": "c302debc73ea",
-  "trigger": "watchdog",
+  "run": "89e8d9b6b2b6",
+  "trigger": "manual",
   "steps": {
     "audit": "success",
     "vod_discover": "success",
