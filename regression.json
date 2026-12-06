@@ -2,13 +2,13 @@
   "date": "2026-12-06",
   "env": {
     "env": "github-actions",
-    "run": "7ba14d11167e",
+    "run": "0c5092735f74",
     "proxy": false,
-    "generated": "2026-12-06 13:56:42 UTC"
+    "generated": "2026-12-06 14:59:58 UTC"
   },
   "passed": true,
-  "total": 104,
-  "ok": 104,
+  "total": 105,
+  "ok": 105,
   "failed": 0,
   "skipped": 0,
   "hard_failed": [],
@@ -55,7 +55,7 @@
       "origin": "第六轮：图片被当 spider jar（352 站）",
       "title": "jar 不得指向确认是图片 / 网页的地址",
       "ok": true,
-      "detail": "0 个确认非 jar 的地址（4167 个媒体后缀的地址已核实内容是 jar）",
+      "detail": "0 个确认非 jar 的地址（4176 个媒体后缀的地址已核实内容是 jar）",
       "critical": true
     },
     {
@@ -875,6 +875,15 @@
       "title": "受限与不可达分开记、Range 只取前 512 字节、坏输入前置报错、人工确认才收录",
       "ok": true,
       "detail": "三态分级/Range 探测/前置校验/人工审核流齐备，空白名单零影响且不绕过门禁",
+      "critical": true
+    },
+    {
+      "id": "B88",
+      "group": "构建链路",
+      "origin": "用户补报最大点播/最大资源/影视建安三条垃圾线路（12-06）",
+      "title": "按 zuidazy.me / zuidapi.com 域名和 jacloudapi.php 路径兜底清 4 条，不写裸词",
+      "ok": true,
+      "detail": "三条按域名/路径兜底、4 条同源全拦、零误伤",
       "critical": true
     },
     {

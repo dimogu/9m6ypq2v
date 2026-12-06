@@ -2,9 +2,9 @@
   "date": "2026-12-06",
   "env": {
     "env": "github-actions",
-    "run": "7ba14d11167e",
+    "run": "0c5092735f74",
     "proxy": false,
-    "generated": "2026-12-06 13:31:46 UTC"
+    "generated": "2026-12-06 14:37:49 UTC"
   },
   "queries": {
     "code": [
@@ -43,8 +43,8 @@
         "IPTV 直播源",
         "电视直播源 教程"
       ],
-      "items": 80,
-      "links": 24,
+      "items": 60,
+      "links": 19,
       "pan": 0,
       "pages": [
         "https://blog.910501.xyz/archives/iptv4",
@@ -60,84 +60,38 @@
   },
   "by_origin": {
     "adopted": {
-      "已采纳复测": 39,
-      "站外·网页": 1
+      "已采纳复测": 35,
+      "站外·网页": 2,
+      "GitHub 配置 lives": 1,
+      "GitHub 活跃仓库": 2
     },
     "tested": {
       "种子聚合": 4,
       "已采纳复测": 40,
-      "GitHub 活跃仓库": 18,
-      "GitHub 配置 lives": 8,
-      "站外·网页": 16,
-      "站外·视频": 19
+      "GitHub 活跃仓库": 27,
+      "GitHub 配置 lives": 66,
+      "站外·网页": 15,
+      "站外·视频": 18
     }
   },
-  "pool": 105,
-  "tested": 105,
-  "new": 13,
+  "pool": 219,
+  "tested": 170,
+  "new": 83,
   "adopted": [
     {
-      "name": "WangMCweijia/m3u-auto·2",
+      "name": "WangMCweijia/m3u-auto",
       "url": "https://raw.githubusercontent.com/WangMCweijia/m3u-auto/main/out/live.txt",
       "chans": 507,
       "groups": 428,
-      "alive": 367,
+      "alive": 326,
       "cn": 503,
       "cn_ratio": 0.992,
-      "rate": 0.857,
-      "rate_lower": 0.6536,
+      "rate": 0.762,
+      "rate_lower": 0.5491,
       "picks": 21,
-      "playable": 18,
+      "playable": 16,
       "henan": 1,
-      "score": 145.1,
-      "origin": "adopted"
-    },
-    {
-      "name": "WangMCweijia/m3u-auto",
-      "url": "https://raw.githubusercontent.com/WangMCweijia/m3u-auto/main/out/live.m3u",
-      "chans": 821,
-      "groups": 572,
-      "alive": 494,
-      "cn": 240,
-      "cn_ratio": 0.292,
-      "rate": 0.864,
-      "rate_lower": 0.6666,
-      "picks": 22,
-      "playable": 19,
-      "henan": 1,
-      "score": 142.4,
-      "origin": "adopted"
-    },
-    {
-      "name": "wnhhh/iptv-list·2",
-      "url": "https://raw.githubusercontent.com/wnhhh/iptv-list/main/iptv.txt",
-      "chans": 2576,
-      "groups": 2568,
-      "alive": 1564,
-      "cn": 288,
-      "cn_ratio": 0.112,
-      "rate": 0.609,
-      "rate_lower": 0.4079,
-      "picks": 23,
-      "playable": 14,
-      "henan": 3,
-      "score": 134.1,
-      "origin": "adopted"
-    },
-    {
-      "name": "wnhhh/iptv-list",
-      "url": "https://raw.githubusercontent.com/wnhhh/iptv-list/main/iptv.m3u",
-      "chans": 2575,
-      "groups": 2567,
-      "alive": 1450,
-      "cn": 288,
-      "cn_ratio": 0.112,
-      "rate": 0.565,
-      "rate_lower": 0.3681,
-      "picks": 23,
-      "playable": 13,
-      "henan": 3,
-      "score": 129.7,
+      "score": 132.2,
       "origin": "adopted"
     },
     {
@@ -157,51 +111,19 @@
       "origin": "adopted"
     },
     {
-      "name": "best-fan/iptv-sources cn_province_status",
-      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_province_status.m3u8",
-      "chans": 202,
-      "groups": 35,
-      "alive": 30,
-      "cn": 202,
-      "cn_ratio": 1.0,
-      "rate": 0.87,
-      "rate_lower": 0.6787,
-      "picks": 23,
-      "playable": 20,
-      "henan": 2,
-      "score": 124.5,
-      "origin": "web:github.com"
-    },
-    {
-      "name": "YFOSOS/iptv-live",
-      "url": "https://raw.githubusercontent.com/YFOSOS/iptv-live/main/live.m3u",
-      "chans": 104,
-      "groups": 104,
-      "alive": 94,
-      "cn": 84,
-      "cn_ratio": 0.808,
-      "rate": 0.905,
-      "rate_lower": 0.7109,
-      "picks": 21,
-      "playable": 19,
+      "name": "WangMCweijia/m3u-auto·2",
+      "url": "https://raw.githubusercontent.com/WangMCweijia/m3u-auto/main/out/live.m3u",
+      "chans": 821,
+      "groups": 572,
+      "alive": 416,
+      "cn": 240,
+      "cn_ratio": 0.292,
+      "rate": 0.727,
+      "rate_lower": 0.5185,
+      "picks": 22,
+      "playable": 16,
       "henan": 1,
-      "score": 123.5,
-      "origin": "adopted"
-    },
-    {
-      "name": "best-fan/iptv-sources cn_all",
-      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8",
-      "chans": 364,
-      "groups": 56,
-      "alive": 46,
-      "cn": 363,
-      "cn_ratio": 0.997,
-      "rate": 0.826,
-      "rate_lower": 0.6286,
-      "picks": 23,
-      "playable": 19,
-      "henan": 2,
-      "score": 121.4,
+      "score": 122.2,
       "origin": "adopted"
     },
     {
@@ -219,6 +141,22 @@
       "henan": 3,
       "score": 120.0,
       "origin": "adopted"
+    },
+    {
+      "name": "best-fan/iptv-sources cn_province",
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_province.m3u8",
+      "chans": 202,
+      "groups": 35,
+      "alive": 29,
+      "cn": 202,
+      "cn_ratio": 1.0,
+      "rate": 0.826,
+      "rate_lower": 0.6286,
+      "picks": 23,
+      "playable": 19,
+      "henan": 2,
+      "score": 120.0,
+      "origin": "web:github.com"
     },
     {
       "name": "lsx9988/my-tvbox-cfg cctv_live",
@@ -269,51 +207,51 @@
       "origin": "adopted"
     },
     {
-      "name": "Inliang/tvbox live-all",
-      "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-all.m3u",
-      "chans": 1391,
-      "groups": 849,
-      "alive": 406,
-      "cn": 633,
-      "cn_ratio": 0.455,
-      "rate": 0.478,
-      "rate_lower": 0.2924,
-      "picks": 23,
-      "playable": 11,
-      "henan": 3,
-      "score": 111.7,
-      "origin": "adopted"
-    },
-    {
-      "name": "feichangHELI/tvsource valid",
-      "url": "https://raw.githubusercontent.com/feichangHELI/tvsource/main/valid.m3u",
-      "chans": 421,
-      "groups": 333,
-      "alive": 266,
-      "cn": 122,
-      "cn_ratio": 0.29,
-      "rate": 0.8,
-      "rate_lower": 0.584,
-      "picks": 20,
-      "playable": 16,
-      "henan": 0,
-      "score": 108.0,
-      "origin": "adopted"
-    },
-    {
-      "name": "zyq1120/iptv-playlist",
-      "url": "https://raw.githubusercontent.com/zyq1120/iptv-playlist/main/iptv.m3u",
-      "chans": 1683,
-      "groups": 1068,
-      "alive": 511,
-      "cn": 663,
-      "cn_ratio": 0.394,
-      "rate": 0.478,
-      "rate_lower": 0.2924,
-      "picks": 23,
-      "playable": 11,
+      "name": "YFOSOS/iptv-live",
+      "url": "https://raw.githubusercontent.com/YFOSOS/iptv-live/main/live.m3u",
+      "chans": 104,
+      "groups": 104,
+      "alive": 84,
+      "cn": 84,
+      "cn_ratio": 0.808,
+      "rate": 0.81,
+      "rate_lower": 0.6,
+      "picks": 21,
+      "playable": 17,
       "henan": 1,
-      "score": 107.3,
+      "score": 113.2,
+      "origin": "adopted"
+    },
+    {
+      "name": "best-fan/iptv-sources cn_all_status",
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all_status.m3u8",
+      "chans": 364,
+      "groups": 56,
+      "alive": 41,
+      "cn": 363,
+      "cn_ratio": 0.997,
+      "rate": 0.739,
+      "rate_lower": 0.5353,
+      "picks": 23,
+      "playable": 17,
+      "henan": 2,
+      "score": 112.3,
+      "origin": "web:github.com"
+    },
+    {
+      "name": "wnhhh/iptv-list",
+      "url": "https://raw.githubusercontent.com/wnhhh/iptv-list/main/iptv.txt",
+      "chans": 2935,
+      "groups": 2926,
+      "alive": 1273,
+      "cn": 301,
+      "cn_ratio": 0.103,
+      "rate": 0.435,
+      "rate_lower": 0.2563,
+      "picks": 23,
+      "playable": 10,
+      "henan": 2,
+      "score": 110.6,
       "origin": "adopted"
     },
     {
@@ -333,6 +271,22 @@
       "origin": "adopted"
     },
     {
+      "name": "Inliang/tvbox live-all",
+      "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-all.m3u",
+      "chans": 1391,
+      "groups": 849,
+      "alive": 369,
+      "cn": 633,
+      "cn_ratio": 0.455,
+      "rate": 0.435,
+      "rate_lower": 0.2563,
+      "picks": 23,
+      "playable": 10,
+      "henan": 3,
+      "score": 104.3,
+      "origin": "adopted"
+    },
+    {
       "name": "ghfast.top/live.m3u",
       "url": "https://ghfast.top/https://raw.githubusercontent.com/ljz704/iptv-hub/main/dist/live.m3u",
       "chans": 379,
@@ -346,6 +300,38 @@
       "playable": 15,
       "henan": 0,
       "score": 102.0,
+      "origin": "adopted"
+    },
+    {
+      "name": "wnhhh/iptv-list·2",
+      "url": "https://raw.githubusercontent.com/wnhhh/iptv-list/main/iptv.m3u",
+      "chans": 2934,
+      "groups": 2925,
+      "alive": 1018,
+      "cn": 301,
+      "cn_ratio": 0.103,
+      "rate": 0.348,
+      "rate_lower": 0.1881,
+      "picks": 23,
+      "playable": 8,
+      "henan": 2,
+      "score": 101.9,
+      "origin": "adopted"
+    },
+    {
+      "name": "feichangHELI/tvsource valid",
+      "url": "https://raw.githubusercontent.com/feichangHELI/tvsource/main/valid.m3u",
+      "chans": 421,
+      "groups": 333,
+      "alive": 250,
+      "cn": 122,
+      "cn_ratio": 0.29,
+      "rate": 0.75,
+      "rate_lower": 0.5313,
+      "picks": 20,
+      "playable": 15,
+      "henan": 0,
+      "score": 101.6,
       "origin": "adopted"
     },
     {
@@ -397,22 +383,6 @@
       "origin": "adopted"
     },
     {
-      "name": "Inliang/tvbox live-fast",
-      "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-fast.m3u",
-      "chans": 990,
-      "groups": 849,
-      "alive": 369,
-      "cn": 340,
-      "cn_ratio": 0.343,
-      "rate": 0.435,
-      "rate_lower": 0.2563,
-      "picks": 23,
-      "playable": 10,
-      "henan": 2,
-      "score": 96.1,
-      "origin": "adopted"
-    },
-    {
       "name": "popopopoqw/iptv-fetcher iptv_all",
       "url": "https://raw.githubusercontent.com/popopopoqw/iptv-fetcher/main/output/iptv_all.m3u",
       "chans": 2126,
@@ -445,19 +415,19 @@
       "origin": "adopted"
     },
     {
-      "name": "xinyicang/live-sources",
-      "url": "https://raw.githubusercontent.com/xinyicang/live-sources/main/tv/live.txt",
-      "chans": 902,
-      "groups": 639,
-      "alive": 278,
-      "cn": 386,
-      "cn_ratio": 0.428,
-      "rate": 0.435,
-      "rate_lower": 0.2563,
+      "name": "zyq1120/iptv-playlist",
+      "url": "https://raw.githubusercontent.com/zyq1120/iptv-playlist/main/iptv.m3u",
+      "chans": 1683,
+      "groups": 1068,
+      "alive": 418,
+      "cn": 663,
+      "cn_ratio": 0.394,
+      "rate": 0.391,
+      "rate_lower": 0.2216,
       "picks": 23,
-      "playable": 10,
-      "henan": 2,
-      "score": 90.2,
+      "playable": 9,
+      "henan": 1,
+      "score": 90.8,
       "origin": "adopted"
     },
     {
@@ -474,6 +444,22 @@
       "playable": 13,
       "henan": 0,
       "score": 90.1,
+      "origin": "adopted"
+    },
+    {
+      "name": "Inliang/tvbox live-fast",
+      "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-fast.m3u",
+      "chans": 990,
+      "groups": 849,
+      "alive": 332,
+      "cn": 340,
+      "cn_ratio": 0.343,
+      "rate": 0.391,
+      "rate_lower": 0.2216,
+      "picks": 23,
+      "playable": 9,
+      "henan": 2,
+      "score": 88.6,
       "origin": "adopted"
     },
     {
@@ -525,51 +511,35 @@
       "origin": "adopted"
     },
     {
-      "name": "Inliang/tvbox live-kaige",
-      "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-kaige.m3u",
-      "chans": 642,
-      "groups": 244,
-      "alive": 127,
-      "cn": 476,
-      "cn_ratio": 0.741,
-      "rate": 0.522,
-      "rate_lower": 0.3296,
-      "picks": 23,
-      "playable": 12,
-      "henan": 1,
-      "score": 86.6,
-      "origin": "adopted"
-    },
-    {
-      "name": "dcx6210124/My-Iptv",
-      "url": "https://raw.githubusercontent.com/dcx6210124/My-Iptv/main/live.m3u",
-      "chans": 352,
-      "groups": 348,
-      "alive": 209,
-      "cn": 137,
-      "cn_ratio": 0.389,
-      "rate": 0.6,
-      "rate_lower": 0.3866,
+      "name": "live.zbds.top/iptv4.m3u",
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "chans": 313,
+      "groups": 309,
+      "alive": 201,
+      "cn": 87,
+      "cn_ratio": 0.278,
+      "rate": 0.65,
+      "rate_lower": 0.4329,
       "picks": 20,
-      "playable": 12,
+      "playable": 13,
       "henan": 0,
-      "score": 85.2,
+      "score": 87.3,
       "origin": "adopted"
     },
     {
-      "name": "gchust/iptv-daily regional",
-      "url": "https://raw.githubusercontent.com/gchust/iptv-daily/main/playlists/regional.m3u",
-      "chans": 115,
-      "groups": 115,
-      "alive": 71,
-      "cn": 41,
-      "cn_ratio": 0.357,
-      "rate": 0.619,
-      "rate_lower": 0.4088,
-      "picks": 21,
-      "playable": 13,
-      "henan": 1,
-      "score": 84.0,
+      "name": "xinyicang/live-sources",
+      "url": "https://raw.githubusercontent.com/xinyicang/live-sources/main/tv/live.txt",
+      "chans": 902,
+      "groups": 639,
+      "alive": 250,
+      "cn": 386,
+      "cn_ratio": 0.428,
+      "rate": 0.391,
+      "rate_lower": 0.2216,
+      "picks": 23,
+      "playable": 9,
+      "henan": 2,
+      "score": 83.5,
       "origin": "adopted"
     },
     {
@@ -605,20 +575,84 @@
       "origin": "adopted"
     },
     {
-      "name": "live.zbds.top/iptv4.m3u",
-      "url": "https://live.zbds.top/tv/iptv4.m3u",
-      "chans": 313,
-      "groups": 309,
-      "alive": 185,
-      "cn": 87,
-      "cn_ratio": 0.278,
+      "name": "shimmering-taffy-8c2940.netlify.app/shim",
+      "url": "https://shimmering-taffy-8c2940.netlify.app/",
+      "chans": 166,
+      "groups": 63,
+      "alive": 36,
+      "cn": 158,
+      "cn_ratio": 0.952,
+      "rate": 0.565,
+      "rate_lower": 0.3681,
+      "picks": 23,
+      "playable": 13,
+      "henan": 0,
+      "score": 81.5,
+      "origin": "cfg:qchengq/Q-tvbox"
+    },
+    {
+      "name": "qchengq/Q-tvbox 6ef791eabaaa",
+      "url": "https://raw.githubusercontent.com/qchengq/Q-tvbox/main/configs/6ef791eabaaa.txt",
+      "chans": 2104,
+      "groups": 1249,
+      "alive": 326,
+      "cn": 722,
+      "cn_ratio": 0.343,
+      "rate": 0.261,
+      "rate_lower": 0.1255,
+      "picks": 23,
+      "playable": 6,
+      "henan": 3,
+      "score": 81.1,
+      "origin": "repo:tvbox"
+    },
+    {
+      "name": "dcx6210124/My-Iptv",
+      "url": "https://raw.githubusercontent.com/dcx6210124/My-Iptv/main/live.m3u",
+      "chans": 352,
+      "groups": 348,
+      "alive": 191,
+      "cn": 137,
+      "cn_ratio": 0.389,
+      "rate": 0.55,
+      "rate_lower": 0.3421,
+      "picks": 20,
+      "playable": 11,
+      "henan": 0,
+      "score": 78.7,
+      "origin": "adopted"
+    },
+    {
+      "name": "gchust/iptv-daily regional",
+      "url": "https://raw.githubusercontent.com/gchust/iptv-daily/main/playlists/regional.m3u",
+      "chans": 115,
+      "groups": 115,
+      "alive": 66,
+      "cn": 41,
+      "cn_ratio": 0.357,
+      "rate": 0.571,
+      "rate_lower": 0.3655,
+      "picks": 21,
+      "playable": 12,
+      "henan": 1,
+      "score": 78.7,
+      "origin": "adopted"
+    },
+    {
+      "name": "ANOKO1122/iptv-zb-zy result",
+      "url": "https://raw.githubusercontent.com/ANOKO1122/iptv-zb-zy/main/output/ipv4/result.m3u",
+      "chans": 137,
+      "groups": 80,
+      "alive": 48,
+      "cn": 90,
+      "cn_ratio": 0.657,
       "rate": 0.6,
       "rate_lower": 0.3866,
       "picks": 20,
       "playable": 12,
       "henan": 0,
-      "score": 81.0,
-      "origin": "adopted"
+      "score": 77.1,
+      "origin": "repo:直播源"
     },
     {
       "name": "gchust/iptv-daily",
@@ -669,75 +703,36 @@
       "origin": "adopted"
     },
     {
-      "name": "gh-proxy.com/iptv4.txt",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.txt",
-      "chans": 408,
-      "groups": 310,
-      "alive": 170,
-      "cn": 127,
-      "cn_ratio": 0.311,
-      "rate": 0.55,
-      "rate_lower": 0.3421,
-      "picks": 20,
-      "playable": 11,
-      "henan": 0,
-      "score": 75.4,
-      "origin": "adopted"
-    },
-    {
-      "name": "mavin521/syiptv iptv_mainstream",
-      "url": "https://raw.githubusercontent.com/mavin521/syiptv/main/iptv_mainstream.m3u",
-      "chans": 551,
-      "groups": 505,
-      "alive": 207,
-      "cn": 223,
-      "cn_ratio": 0.405,
-      "rate": 0.409,
-      "rate_lower": 0.2326,
-      "picks": 22,
-      "playable": 9,
-      "henan": 1,
-      "score": 75.2,
-      "origin": "adopted"
-    },
-    {
-      "name": "cdn.jsdelivr.net/live.m3u",
-      "url": "https://cdn.jsdelivr.net/npm/wkc0001-tvbox-independent@0.5.16/live.m3u",
-      "chans": 510,
-      "groups": 411,
-      "alive": 196,
-      "cn": 194,
-      "cn_ratio": 0.38,
+      "name": "Inliang/tvbox live-kaige",
+      "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-kaige.m3u",
+      "chans": 642,
+      "groups": 244,
+      "alive": 117,
+      "cn": 476,
+      "cn_ratio": 0.741,
       "rate": 0.478,
       "rate_lower": 0.2924,
       "picks": 23,
       "playable": 11,
       "henan": 0,
-      "score": 74.7,
+      "score": 75.4,
       "origin": "adopted"
     }
   ],
   "rejected": [
     {
-      "name": "best-fan/iptv-sources cn_all_status",
-      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all_status.m3u8",
-      "why": "内容重复（与已采纳 https://raw.githubusercontent.com/best-f 频道完全一致）",
-      "chans": 364,
-      "rate": 0.826
-    },
-    {
-      "name": "best-fan/iptv-sources cn_province",
-      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_province.m3u8",
+      "name": "best-fan/iptv-sources cn_province_status",
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_province_status.m3u8",
       "why": "内容重复（与已采纳 https://raw.githubusercontent.com/best-f 频道完全一致）",
       "chans": 202,
-      "rate": 0.826
+      "rate": 0.783
     },
     {
-      "name": "best-fan/iptv-sources cn_cctv",
-      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_cctv.m3u8",
-      "why": "抽样不足（18 < 20）",
-      "chans": 159,
-      "rate": 0.667
+      "name": "best-fan/iptv-sources cn_all",
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8",
+      "why": "内容重复（与已采纳 https://raw.githubusercontent.com/best-f 频道完全一致）",
+      "chans": 364,
+      "rate": 0.696
     },
     {
       "name": "best-fan/iptv-sources cn_pay",
@@ -754,32 +749,46 @@
       "rate": 0.667
     },
     {
-      "name": "best-fan/iptv-sources cn_cctv_status",
-      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_cctv_status.m3u8",
-      "why": "抽样不足（18 < 20）",
-      "chans": 159,
-      "rate": 0.611
+      "name": "ghfast.top/iptv.txt",
+      "url": "https://ghfast.top/raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt",
+      "why": "频道太少（18）",
+      "chans": 18,
+      "rate": 0.667
     },
     {
       "name": "gh-proxy.com/iptv4.m3u",
       "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
       "why": "内容重复（与已采纳 https://live.zbds.top/tv/iptv4.m3u 频道完全一致）",
       "chans": 313,
+      "rate": 0.65
+    },
+    {
+      "name": "best-fan/iptv-sources cn_cctv",
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_cctv.m3u8",
+      "why": "抽样不足（18 < 20）",
+      "chans": 159,
+      "rate": 0.611
+    },
+    {
+      "name": "ANOKO1122/iptv-zb-zy result·2",
+      "url": "https://raw.githubusercontent.com/ANOKO1122/iptv-zb-zy/main/output/ipv4/result.txt",
+      "why": "内容重复（与已采纳 https://raw.githubusercontent.com/ANOKO1 频道完全一致）",
+      "chans": 137,
       "rate": 0.6
+    },
+    {
+      "name": "best-fan/iptv-sources cn_cctv_status",
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_cctv_status.m3u8",
+      "why": "抽样不足（18 < 20）",
+      "chans": 159,
+      "rate": 0.556
     },
     {
       "name": "live.zbds.top/iptv4.txt",
       "url": "https://live.zbds.top/tv/iptv4.txt",
       "why": "内容重复（与已采纳 https://gh-proxy.com/raw.githubuserconte 频道完全一致）",
       "chans": 408,
-      "rate": 0.55
-    },
-    {
-      "name": "yjw94ss/iptv-tv world",
-      "url": "https://raw.githubusercontent.com/yjw94ss/iptv-tv/main/world/world.m3u",
-      "why": "中文频道占比过低（43/13123 = 0.3%）",
-      "chans": 13123,
-      "rate": 0.35
+      "rate": 0.5
     },
     {
       "name": "iptv-org.github.io/index.country.m3u",
@@ -789,18 +798,11 @@
       "rate": 0.35
     },
     {
-      "name": "xJEYDAin/iptv-scraper iptv-org_20261206",
-      "url": "https://raw.githubusercontent.com/xJEYDAin/iptv-scraper/master/filtered/iptv-org_20261206.m3u",
-      "why": "中文频道占比过低（43/10518 = 0.4%）",
-      "chans": 10518,
-      "rate": 0.25
-    },
-    {
-      "name": "wsc7758/iptv·2",
-      "url": "https://raw.githubusercontent.com/wsc7758/iptv/master/tv.txt",
-      "why": "真活频道太少（≈13 个能看，55 组 × 24%）",
-      "chans": 149,
-      "rate": 0.238
+      "name": "cdn.gh-proxy.org/ipv6.m3u",
+      "url": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "why": "真活频道太少（≈16 个能看，82 组 × 20%）",
+      "chans": 82,
+      "rate": 0.2
     },
     {
       "name": "live.fanmingming.com/ipv6.m3u",
@@ -817,13 +819,6 @@
       "rate": 0.174
     },
     {
-      "name": "yjw94ss/iptv-tv cn",
-      "url": "https://raw.githubusercontent.com/yjw94ss/iptv-tv/main/cn/cn.m3u",
-      "why": "内容重复（与已采纳 https://raw.githubusercontent.com/Guovin 频道完全一致）",
-      "chans": 1618,
-      "rate": 0.174
-    },
-    {
       "name": "iptv-org.github.io/index.category.m3u",
       "url": "https://iptv-org.github.io/iptv/index.category.m3u",
       "why": "中文频道占比过低（44/12207 = 0.4%）",
@@ -831,18 +826,39 @@
       "rate": 0.15
     },
     {
-      "name": "nos.netease.com/3d75a78a0fc7ede372c03598",
-      "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
-      "why": "真活频道太少（≈10 个能看，67 组 × 15%）",
-      "chans": 67,
-      "rate": 0.15
+      "name": "cdn.gh-proxy.org/ipv4.m3u",
+      "url": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+      "why": "可播率 13%（3/23，95% 下限 5%）",
+      "chans": 1226,
+      "rate": 0.13
     },
     {
-      "name": "wsc7758/iptv",
-      "url": "https://raw.githubusercontent.com/wsc7758/iptv/master/iptv.txt",
-      "why": "可播率 14%（3/21，95% 下限 5%）",
-      "chans": 226,
-      "rate": 0.143
+      "name": "3043.kstore.space/bhzb.txt",
+      "url": "https://3043.kstore.space/bhvip/bhzb.txt",
+      "why": "可播率 9%（2/22，95% 下限 3%）",
+      "chans": 614,
+      "rate": 0.091
+    },
+    {
+      "name": "deshadow39-Tainwan/TVBox-Config TVBox_Gl",
+      "url": "https://raw.githubusercontent.com/deshadow39-Tainwan/TVBox-Config/main/TVBox_Global_Live.m3u",
+      "why": "中文频道占比过低（37/2631 = 1.4%）",
+      "chans": 2631,
+      "rate": 0.05
+    },
+    {
+      "name": "JinRudy/tvbox-more tvboxlive",
+      "url": "https://raw.githubusercontent.com/JinRudy/tvbox-more/main/tvboxlive.txt",
+      "why": "可播率 5%（1/20，95% 下限 1%）",
+      "chans": 125,
+      "rate": 0.05
+    },
+    {
+      "name": "fqu2003/tvbox gxtv",
+      "url": "https://raw.githubusercontent.com/fqu2003/tvbox/main/xiaosa2026/js/gxtv.txt",
+      "why": "可播率 4%（1/23，95% 下限 1%）",
+      "chans": 1600,
+      "rate": 0.043
     },
     {
       "name": "qist/tvbox tvlive",
@@ -852,10 +868,80 @@
       "rate": 0.043
     },
     {
-      "name": "xJEYDAin/iptv-scraper freetv-fun_2026082",
-      "url": "https://raw.githubusercontent.com/xJEYDAin/iptv-scraper/master/filtered/freetv-fun_20260826.m3u",
+      "name": "cdn.gh-proxy.org/iptv.m3u",
+      "url": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/zbefine/iptv/main/iptv.m3u",
+      "why": "可播率 4%（1/23，95% 下限 1%）",
+      "chans": 1286,
+      "rate": 0.043
+    },
+    {
+      "name": "gh-proxy.org/iptv.m3u",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niuber/iptv-api/refs/heads/master/output/iptv.m3u",
       "why": "可播率 0%（0/23，95% 下限 0%）",
-      "chans": 3596,
+      "chans": 261,
+      "rate": 0.0
+    },
+    {
+      "name": "m3u.ibert.me/cymz6_lives.txt",
+      "url": "https://m3u.ibert.me/txt/cymz6_lives.txt",
+      "why": "可播率 0%（0/23，95% 下限 0%）",
+      "chans": 119,
+      "rate": 0.0
+    },
+    {
+      "name": "fqu2003/tvbox 广西电信ITV",
+      "url": "https://raw.githubusercontent.com/fqu2003/tvbox/main/js/广西电信ITV.txt",
+      "why": "可播率 0%（0/21，95% 下限 0%）",
+      "chans": 142,
+      "rate": 0.0
+    },
+    {
+      "name": "kakaxi.indevs.in/ipv4.txt",
+      "url": "http://kakaxi.indevs.in/ipv4.txt",
+      "why": "可播率 0%（0/23，95% 下限 0%）",
+      "chans": 335,
+      "rate": 0.0
+    },
+    {
+      "name": "gh-proxy.com/ipv4.txt",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/ipv4.txt",
+      "why": "可播率 0%（0/23，95% 下限 0%）",
+      "chans": 335,
+      "rate": 0.0
+    },
+    {
+      "name": "gaotianliuyun/gao list",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt",
+      "why": "可播率 0%（0/20，95% 下限 0%）",
+      "chans": 202,
+      "rate": 0.0
+    },
+    {
+      "name": "Wang963963/Auto_iptv auto_iptv_wang",
+      "url": "https://raw.githubusercontent.com/Wang963963/Auto_iptv/main/auto_iptv_wang.m3u",
+      "why": "以 IPv6/组播为主（23/23）",
+      "chans": 743,
+      "rate": 0.0
+    },
+    {
+      "name": "m3u.ibert.me/cn.txt",
+      "url": "https://m3u.ibert.me/txt/cn.txt",
+      "why": "可播率 0%（0/20，95% 下限 0%）",
+      "chans": 167,
+      "rate": 0.0
+    },
+    {
+      "name": "skyyaman/tvbox cctv",
+      "url": "https://raw.githubusercontent.com/skyyaman/tvbox/main/txt/cctv.txt",
+      "why": "可播率 0%（0/23，95% 下限 0%）",
+      "chans": 485,
+      "rate": 0.0
+    },
+    {
+      "name": "gh-proxy.com/iptv.m3u",
+      "url": "https://gh-proxy.com/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
+      "why": "可播率 0%（0/21，95% 下限 0%）",
+      "chans": 120,
       "rate": 0.0
     },
     {
@@ -866,10 +952,24 @@
       "rate": 0.0
     },
     {
+      "name": "myernestlu.github.io/zby.txt",
+      "url": "https://myernestlu.github.io/zby.txt",
+      "why": "可播率 0%（0/21，95% 下限 0%）",
+      "chans": 589,
+      "rate": 0.0
+    },
+    {
       "name": "sub.ottiptv.cc/douyuyqk.m3u",
       "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
       "why": "可播率 0%（0/20，95% 下限 0%）",
       "chans": 919,
+      "rate": 0.0
+    },
+    {
+      "name": "m3u.ibert.me/y_g.txt",
+      "url": "https://m3u.ibert.me/txt/y_g.txt",
+      "why": "可播率 0%（0/20，95% 下限 0%）",
+      "chans": 123,
       "rate": 0.0
     },
     {
@@ -887,117 +987,19 @@
       "rate": 0.0
     },
     {
-      "name": "zheng197600/tvbox 电影",
-      "url": "https://raw.githubusercontent.com/zheng197600/tvbox/main/tv/电影.txt",
-      "why": "中文频道占比过低（43/5478 = 0.8%）",
-      "chans": 5478,
+      "name": "sub.ottiptv.cc/bililive.m3u",
+      "url": "https://sub.ottiptv.cc/bililive.m3u",
+      "why": "中文频道占比过低（15/786 = 1.9%）",
+      "chans": 786,
       "rate": 0.0
     },
     {
-      "name": "zheng197600/tvbox 午夜频道",
-      "url": "https://raw.githubusercontent.com/zheng197600/tvbox/main/tv/午夜频道.txt",
-      "why": "中文频道占比过低（100/15492 = 0.6%）",
-      "chans": 15492,
-      "rate": 0.0
-    },
-    {
-      "name": "sh731928441/Vtuber-Live Vtuber-Live 使用教程",
-      "url": "https://raw.githubusercontent.com/sh731928441/Vtuber-Live/main/release/Vtuber-Live/Vtuber-Live 使用教程.txt",
+      "name": "xhztv.top/njyy.txt",
+      "url": "http://xhztv.top/njyy.txt",
       "why": "频道太少（0）",
       "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "tv.750319.xyz/live.txt",
-      "url": "https://tv.750319.xyz/live.txt",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "gh.bravetimes.cn/gh.bravetimes.cn",
-      "url": "https://gh.bravetimes.cn",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "tv.750319.xyz/webview.m3u",
-      "url": "https://tv.750319.xyz/webview.m3u",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "gitee.com/%E7%A7%BB%E5%8A%A8iptv6.txt",
-      "url": "https://gitee.com/explorerromos/zhiboyuandiy/raw/master/%E7%A7%BB%E5%8A%A8iptv6.txt",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "gh.927223.xyz/iptv.m3u",
-      "url": "https://gh.927223.xyz/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "www.cuiuc.com/01.m3u",
-      "url": "https://www.cuiuc.com/qt/iptv/01.m3u",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "wsc7758/iptv blacklist",
-      "url": "https://raw.githubusercontent.com/wsc7758/iptv/master/config/blacklist.txt",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "rrd.me/eTEueCCTV1",
-      "url": "http://rrd.me/eTEueCCTV1",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "www.videolan.org/www.videolan.org",
-      "url": "https://www.videolan.org",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "live.cjyun.org/s10008-live-hbws.m3u8",
-      "url": "http://live.cjyun.org/hubeitv/s10008-live-hbws.m3u8",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "live.cjyun.org/s10008-live-hbjs.m3u8",
-      "url": "http://live.cjyun.org/hubeitv/s10008-live-hbjs.m3u8",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "jo32/tvbox-silicon ThirdPartyNotices",
-      "url": "https://raw.githubusercontent.com/jo32/tvbox-silicon/main/App/Resources/ThirdPartyNotices.txt",
-      "why": "频道太少（0）",
-      "chans": 0,
-      "rate": 0.0
-    },
-    {
-      "name": "live.zbds.top/iptv6.txt",
-      "url": "https://live.zbds.top/tv/iptv6.txt",
-      "why": "频道太少（2）",
-      "chans": 2,
       "rate": 0.0
     }
   ],
-  "elapsed": 162.4
+  "elapsed": 197.9
 }
