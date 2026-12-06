@@ -13,9 +13,9 @@
 | A02 | 第九轮：导入报 IllegalStateException | style / header 不得是 JSON 对象 | ✅ 通过 | 0 处对象型 style/header（不会抛 IllegalStateException） |
 | A03 | 第九轮 / 第三轮 / 类型契约修复 | 类型契约：sites/parses.type 整数、lives.type 字符串、playerType/gridview 非字符串 | ✅ 通过 | playerType/gridview 为整数，sites/parses.type 为整数，lives.type 为字符串 |
 | A04 | 第九轮：播放期 NullPointerException(String.trim()) | 裸 trim 的 String 字段不得缺失 / null / 非字符串 | ✅ 通过 | 客户端会裸 trim() 的字段全部非 null（不会 NPE 闪退） |
-| A05 | 第六轮：图片被当 spider jar（352 站） | jar 不得指向确认是图片 / 网页的地址 | ✅ 通过 | 0 个确认非 jar 的地址（4164 个媒体后缀的地址已核实内容是 jar） |
+| A05 | 第六轮：图片被当 spider jar（352 站） | jar 不得指向确认是图片 / 网页的地址 | ✅ 通过 | 0 个确认非 jar 的地址（4167 个媒体后缀的地址已核实内容是 jar） |
 | A06 | 第五轮：jar 字段带前后空格（26 站） | jar 值必须已 strip | ✅ 通过 | jar 值无前后空白（不会被误判缺 jar / 拉 404） |
-| A07 | 第一轮：csp 爬虫节点没有 jar | csp 站点缺 jar 比例不超过 30% | ✅ 通过 | 0/3202 个 csp 站点缺 jar（上游本身可能没写，阈值 30%） |
+| A07 | 第一轮：csp 爬虫节点没有 jar | csp 站点缺 jar 比例不超过 30% | ✅ 通过 | 0/3381 个 csp 站点缺 jar（上游本身可能没写，阈值 30%） |
 | A08 | 合并坑：上游相对路径未绝对化 | api/jar/ext/url 不得是相对路径 | ✅ 通过 | 0 处 ./ ../ 相对路径 |
 | A09 | 第九轮：yw88075 相对仓库根拼错（138 站首页空白） | 无相邻重复路径段（跳过 raw 的 owner/repo 同名） | ✅ 通过 | 0 处 XBPQ/XBPQ 类基准拼错 |
 | A10 | 第八轮：换皮名 / raw-jsdelivr-gh-proxy 别名重复 | 站点 / 直播 / 解析按内容指向去重 | ✅ 通过 | 10 份配置按内容指向判重后均无重复 |
@@ -37,7 +37,7 @@
 | B04 | 第九轮：jsDelivr @main 顽固缓存 / purge 需多轮 | purge 同时清两种路径且 workflow 至少 2 轮 | ✅ 通过 | 无版本号 + @main 双路径 purge；--attempts 3 |
 | B05 | 第八轮：stable tag 里没有新增文件却造出 404 链接 / 连续 3 天才推进 | stable.py 用 git cat-file 判文件、min-streak 3 | ✅ 通过 | tag_contains 用 git cat-file -e 判文件存在 + 3 天连胜门槛均在位 |
 | B06 | 第十一轮：同一天多次运行 history 覆盖快照 | history.py 按日期存快照、连胜按天计 | ✅ 通过 | 快照按 date 命名，streak 按天数 |
-| B07 | 第九轮：choose_base 第三列修相对仓库根的路径 | sources.txt 格式合法且源数量未塌 | ✅ 通过 | 37 个上游源，格式异常 0 条 |
+| B07 | 第九轮：choose_base 第三列修相对仓库根的路径 | sources.txt 格式合法且源数量未塌 | ✅ 通过 | 40 个上游源，格式异常 0 条 |
 | B08 | 第十轮：关键词外置 / 生成物本地只读 | blocklist 非空、.gitignore 覆盖、local_readonly 在位 | ✅ 通过 | blocklist / .gitignore / local_readonly.py 三项齐全 |
 | B09 | 各轮修复必须有硬断言守着，不能只靠文档 | assertions.py 覆盖全部关键回归防线 | ✅ 通过 | 18 条关键硬断言全部在位 |
 | B10 | 每日保险丝结果 | 当日回归断言已通过 | ✅ 通过 | date=2026-12-06 / passed=True，50 项检查，失败 [] |
