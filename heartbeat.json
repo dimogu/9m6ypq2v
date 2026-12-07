@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06 15:00:00 UTC",
-  "generated_epoch": 1796569200,
-  "config_updated": "2026-12-06 14:38:48 UTC",
-  "config_epoch": 1796567928,
+  "generated": "2026-12-07 02:09:10 UTC",
+  "generated_epoch": 1796609350,
+  "config_updated": "2026-12-07 01:47:29 UTC",
+  "config_epoch": 1796608049,
   "state": "ok",
   "degraded": false,
-  "sites": 4638,
+  "sites": 4716,
   "check": "generated_epoch 超过 30 小时未变化视为更新延迟，超过 50 小时判停更；本文件由健康页随每次成功构建重写",
   "ok_hours": 30,
   "late_hours": 50
