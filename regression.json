@@ -2,13 +2,13 @@
   "date": "2026-12-09",
   "env": {
     "env": "github-actions",
-    "run": "b5060a0c3851",
+    "run": "4d182a83efc4",
     "proxy": false,
-    "generated": "2026-12-09 04:59:33 UTC"
+    "generated": "2026-12-09 09:08:06 UTC"
   },
   "passed": true,
-  "total": 105,
-  "ok": 105,
+  "total": 106,
+  "ok": 106,
   "failed": 0,
   "skipped": 0,
   "hard_failed": [],
@@ -55,7 +55,7 @@
       "origin": "第六轮：图片被当 spider jar（352 站）",
       "title": "jar 不得指向确认是图片 / 网页的地址",
       "ok": true,
-      "detail": "0 个确认非 jar 的地址（4166 个媒体后缀的地址已核实内容是 jar）",
+      "detail": "0 个确认非 jar 的地址（4140 个媒体后缀的地址已核实内容是 jar）",
       "critical": true
     },
     {
@@ -289,7 +289,7 @@
       "origin": "每轮交付前的基础检查",
       "title": "全部 scripts/*.py 可编译",
       "ok": true,
-      "detail": "42 个脚本全部编译通过",
+      "detail": "44 个脚本全部编译通过",
       "critical": true
     },
     {
@@ -298,7 +298,7 @@
       "origin": "本轮：tag 复用时指针 commit 写成当前 HEAD、与不可变 tag 不一致",
       "title": "stable.json 的 commit 指向 tag 实际提交",
       "ok": true,
-      "detail": "tag=stable-20261208 / 指针 commit=65a2c41d3b / tag 实际=65a2c41d3b",
+      "detail": "tag=stable-20261209 / 指针 commit=5f6e2f9320 / tag 实际=5f6e2f9320",
       "critical": true
     },
     {
@@ -884,6 +884,15 @@
       "title": "按 zuidazy.me / zuidapi.com 域名和 jacloudapi.php 路径兜底清 4 条，不写裸词",
       "ok": true,
       "detail": "三条按域名/路径兜底、4 条同源全拦、零误伤",
+      "critical": true
+    },
+    {
+      "id": "B89",
+      "group": "构建链路",
+      "origin": "2026-12-09 借鉴 Summer-Tv 的站点质量分/时间衰减/连续失败降权/SPS 真实分辨率",
+      "title": "质量分只做同档内细排、不改四档与置顶；衰减 30 天半衰、连续失败只降权不删站",
+      "ok": true,
+      "detail": "贝叶斯平滑/速度系数/30天半衰期/连续失败降权/只标注不删站/无状态零影响 全部成立",
       "critical": true
     },
     {
