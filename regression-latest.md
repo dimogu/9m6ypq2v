@@ -1,4 +1,4 @@
-# 全历史问题回归复核 · 2026-12-08
+# 全历史问题回归复核 · 2026-12-09
 
 把九轮迭代里真实出现过的故障逐条复核，确认修复仍在、防线没被绕过。
 默认离线，`--online` 追加线上线路比对；判定环境：github-actions。
@@ -13,9 +13,9 @@
 | A02 | 第九轮：导入报 IllegalStateException | style / header 不得是 JSON 对象 | ✅ 通过 | 0 处对象型 style/header（不会抛 IllegalStateException） |
 | A03 | 第九轮 / 第三轮 / 类型契约修复 | 类型契约：sites/parses.type 整数、lives.type 字符串、playerType/gridview 非字符串 | ✅ 通过 | playerType/gridview 为整数，sites/parses.type 为整数，lives.type 为字符串 |
 | A04 | 第九轮：播放期 NullPointerException(String.trim()) | 裸 trim 的 String 字段不得缺失 / null / 非字符串 | ✅ 通过 | 客户端会裸 trim() 的字段全部非 null（不会 NPE 闪退） |
-| A05 | 第六轮：图片被当 spider jar（352 站） | jar 不得指向确认是图片 / 网页的地址 | ✅ 通过 | 0 个确认非 jar 的地址（4143 个媒体后缀的地址已核实内容是 jar） |
+| A05 | 第六轮：图片被当 spider jar（352 站） | jar 不得指向确认是图片 / 网页的地址 | ✅ 通过 | 0 个确认非 jar 的地址（4166 个媒体后缀的地址已核实内容是 jar） |
 | A06 | 第五轮：jar 字段带前后空格（26 站） | jar 值必须已 strip | ✅ 通过 | jar 值无前后空白（不会被误判缺 jar / 拉 404） |
-| A07 | 第一轮：csp 爬虫节点没有 jar | csp 站点缺 jar 比例不超过 30% | ✅ 通过 | 0/3373 个 csp 站点缺 jar（上游本身可能没写，阈值 30%） |
+| A07 | 第一轮：csp 爬虫节点没有 jar | csp 站点缺 jar 比例不超过 30% | ✅ 通过 | 0/3369 个 csp 站点缺 jar（上游本身可能没写，阈值 30%） |
 | A08 | 合并坑：上游相对路径未绝对化 | api/jar/ext/url 不得是相对路径 | ✅ 通过 | 0 处 ./ ../ 相对路径 |
 | A09 | 第九轮：yw88075 相对仓库根拼错（138 站首页空白） | 无相邻重复路径段（跳过 raw 的 owner/repo 同名） | ✅ 通过 | 0 处 XBPQ/XBPQ 类基准拼错 |
 | A10 | 第八轮：换皮名 / raw-jsdelivr-gh-proxy 别名重复 | 站点 / 直播 / 解析按内容指向去重 | ✅ 通过 | 10 份配置按内容指向判重后均无重复 |
@@ -40,12 +40,12 @@
 | B07 | 第九轮：choose_base 第三列修相对仓库根的路径 | sources.txt 格式合法且源数量未塌 | ✅ 通过 | 40 个上游源，格式异常 0 条 |
 | B08 | 第十轮：关键词外置 / 生成物本地只读 | blocklist 非空、.gitignore 覆盖、local_readonly 在位 | ✅ 通过 | blocklist / .gitignore / local_readonly.py 三项齐全 |
 | B09 | 各轮修复必须有硬断言守着，不能只靠文档 | assertions.py 覆盖全部关键回归防线 | ✅ 通过 | 18 条关键硬断言全部在位 |
-| B10 | 每日保险丝结果 | 当日回归断言已通过 | ✅ 通过 | date=2026-12-08 / passed=True，50 项检查，失败 [] |
+| B10 | 每日保险丝结果 | 当日回归断言已通过 | ✅ 通过 | date=2026-12-09 / passed=True，50 项检查，失败 [] |
 | B11 | 第十轮：误杀率 52% 证明单日判定不可信 | quality.json 保留多日历史与抽样基线 | ✅ 通过 | 多日历史 / 连败 / 抽样基线字段齐全（14 天） |
 | B12 | 第九轮：README 要求 Pages 主线路；健康页给无版本 CDN 链接 | README 主线路 Pages / health.py 直链带 @main | ✅ 通过 | README 主推 Pages、无无版本号 CDN 直链；健康页直链均带 @main |
 | B13 | 本轮：健康页 </table> 写在 for 循环体内（线上 33 闭合 / 5 开标签） | 生成的健康页 HTML 表格标签平衡 | ✅ 通过 | 源码静态检查：10 个表格闭合均在循环外 |
 | B14 | 每轮交付前的基础检查 | 全部 scripts/*.py 可编译 | ✅ 通过 | 42 个脚本全部编译通过 |
-| B15 | 本轮：tag 复用时指针 commit 写成当前 HEAD、与不可变 tag 不一致 | stable.json 的 commit 指向 tag 实际提交 | ✅ 通过 | tag=stable-20261207 / 指针 commit=820e5b80d6 / tag 实际=820e5b80d6 |
+| B15 | 本轮：tag 复用时指针 commit 写成当前 HEAD、与不可变 tag 不一致 | stable.json 的 commit 指向 tag 实际提交 | ✅ 通过 | tag=stable-20261208 / 指针 commit=65a2c41d3b / tag 实际=65a2c41d3b |
 | B16 | 本轮：lives/parses 半量兜底误伤设计内解析截断（已被断言拦下） | polish 的集合兜底只在被清空时触发 | ✅ 通过 | 兜底只判「清空」，不会把 parse_cap 的配额截断当异常回退 |
 | B17 | 本轮：上游改版返回 JSON 数组让整个每日构建崩溃 | build.py 对非对象 JSON 与非法 URL 有兜底 | ✅ 通过 | 非 dict JSON 跳过该源 + fetch 先 percent-encode，单源坏数据不再拖垮整天构建 |
 | B18 | 本轮：`or len(body) > 0` 让可播率判定完全失效（虚高） | play_probe 媒体判定排除 HTML | ✅ 通过 | 纯魔数白名单（#EXTM3U/ftyp/FLV/TS188），HTML 错误页天然不匹配；不再「任何非空 200 都算媒体」 |

@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "passed": true,
   "warning": null,
   "env": {
     "env": "github-actions",
-    "run": "95428c01a716",
+    "run": "b5060a0c3851",
     "proxy": false,
-    "generated": "2026-12-08 07:12:12 UTC"
+    "generated": "2026-12-09 04:57:36 UTC"
   },
   "checks": {
     "json_valid_no_dup_key": true,
@@ -71,11 +71,11 @@
     },
     "no_site_collapse": {
       "ok": true,
-      "detail": "今日 4786（build 后 = 保留 4622 + 剔除 164），昨日 4881，下限 60%"
+      "detail": "今日 4782（build 后 = 保留 4620 + 剔除 162），昨日 4786，下限 60%"
     },
     "no_site_surge": {
       "ok": true,
-      "detail": "今日 4786（build 后），昨日 4881（-1.9%），上限 +35%"
+      "detail": "今日 4782（build 后），昨日 4786（-0.1%），上限 +35%"
     },
     "csp_has_jar": {
       "ok": true,
@@ -99,7 +99,7 @@
     },
     "home_subset_of_full": {
       "ok": true,
-      "detail": "首页版 2396 ⊆ 全量 4622"
+      "detail": "首页版 2401 ⊆ 全量 4620"
     },
     "homefirst_same_site_count": {
       "ok": true,
@@ -123,7 +123,7 @@
     },
     "play_rate_has_denominator": {
       "ok": true,
-      "detail": "可播率带分母：CMS 154/4622（3.3%），抽样 150，95% CI [0.1506, 0.1739]，权重覆盖率 1.0，分层样本 {'home_ok': 86, 'other': 64}"
+      "detail": "可播率带分母：CMS 153/4620（3.3%），抽样 150，95% CI [0.1526, 0.1722]，权重覆盖率 1.0，分层样本 {'home_ok': 101, 'other': 49}"
     },
     "all_versions_subset_of_full": {
       "ok": true,
@@ -207,7 +207,7 @@
     },
     "nojar_variants_still_clean": {
       "ok": true,
-      "detail": "6 份零 jar 版无 jar / csp_ / 全局 spider；严格口径残留 {'tvbox-lite.json': 18, 'tvbox-network.json': 10, 'tvbox-cn-fast.json': 3, 'tvbox-lite-homefirst.json': 18, 'tvbox-network-homefirst.json': 10}"
+      "detail": "6 份零 jar 版无 jar / csp_ / 全局 spider；严格口径残留 {'tvbox-lite.json': 19, 'tvbox-network.json': 11, 'tvbox-cn-fast.json': 5, 'tvbox-lite-homefirst.json': 19, 'tvbox-network-homefirst.json': 11}"
     },
     "quality_nojar_clean": {
       "ok": true,
@@ -215,12 +215,12 @@
     },
     "live_merge_coverage": {
       "ok": true,
-      "detail": "直播总表覆盖率 39.9%（698/1750 个候选台）低于参考阈值 55%；本轮只记录、不阻断，待真实分布校准",
+      "detail": "直播总表覆盖率 38.4%（634/1653 个候选台）低于参考阈值 55%；本轮只记录、不阻断，待真实分布校准",
       "warning": true
     },
     "live_sources_sane": {
       "ok": true,
-      "detail": "专列表 25 个频道、直播总表 698 个频道 / 921 条线路、收费黑名单 1 条、配置无引用断裂"
+      "detail": "专列表 27 个频道、直播总表 634 个频道 / 863 条线路、收费黑名单 1 条、配置无引用断裂"
     },
     "live_discovered_sane": {
       "ok": true,
@@ -232,15 +232,15 @@
     },
     "live_audit_state_sane": {
       "ok": true,
-      "detail": "跟踪 123 个源，其中 8 个已达淘汰门槛（应已剔除）"
+      "detail": "跟踪 124 个源，其中 19 个已达淘汰门槛（应已剔除）"
     },
     "urls_wellformed": {
       "ok": true,
-      "detail": "核对 9004 条地址，协议/域名/字符均合法"
+      "detail": "核对 8918 条地址，协议/域名/字符均合法"
     },
     "github_mirror_sane": {
       "ok": true,
-      "detail": "反代 https://ghproxy.net/（2 路分摊），改写 {\"spider\": 5, \"jar\": 4224, \"ext\": 5419, \"lives.url\": 1100, \"meta.jar_top\": 14, \"api\": 3563}（原始直链 8098 条）"
+      "detail": "反代 https://ghproxy.net/（2 路分摊），改写 {\"spider\": 5, \"jar\": 4257, \"ext\": 5426, \"lives.url\": 1100, \"meta.jar_top\": 13, \"api\": 3553}（原始直链 8119 条）"
     },
     "no_raw_direct_link": {
       "ok": true,
@@ -252,29 +252,29 @@
     },
     "live_sites_sane": {
       "ok": true,
-      "detail": "点播站点 4764 个，其中直播类 200 个（详见 reports/live-sites.json）"
+      "detail": "点播站点 4758 个，其中直播类 200 个（详见 reports/live-sites.json）"
     },
     "jar_sample_reachable": {
       "ok": true,
-      "detail": "8/20 可用 (40%, 阈值 20%，昨日 35%，失败项重测 +3/15)",
-      "sample_delta_pp": -5.0,
+      "detail": "8/20 可用 (40%, 阈值 20%，昨日 40%，失败项重测 +0/12)",
+      "sample_delta_pp": 0.0,
       "sample_drop_warning": false,
       "fail_kinds": {
-        "hard": 3,
-        "transient": 9,
-        "hard_ratio": 0.15,
+        "hard": 7,
+        "transient": 5,
+        "hard_ratio": 0.35,
         "hard_block_at": 16.0
       }
     },
     "ext_sample_reachable": {
       "ok": true,
-      "detail": "13/20 可用 (65%, 阈值 20%，昨日 60%，失败项重测 +5/12)",
-      "sample_delta_pp": -5.0,
+      "detail": "13/20 可用 (65%, 阈值 20%，昨日 65%，失败项重测 +0/7)",
+      "sample_delta_pp": 0.0,
       "sample_drop_warning": false,
       "fail_kinds": {
-        "hard": 2,
-        "transient": 5,
-        "hard_ratio": 0.1,
+        "hard": 6,
+        "transient": 1,
+        "hard_ratio": 0.3,
         "hard_block_at": 16.0
       }
     }
@@ -283,17 +283,11 @@
   "warnings": [
     {
       "name": "live_merge_coverage",
-      "detail": "直播总表覆盖率 39.9%（698/1750 个候选台）低于参考阈值 55%；本轮只记录、不阻断，待真实分布校准"
+      "detail": "直播总表覆盖率 38.4%（634/1653 个候选台）低于参考阈值 55%；本轮只记录、不阻断，待真实分布校准"
     }
   ],
   "sample": {
     "jar": [
-      {
-        "url": "http://w.junce.dpdns.org/PandaQ261207c.png",
-        "status": 200,
-        "ok": true,
-        "fail_kind": ""
-      },
       {
         "url": "https://raw.iqiq.io/xianyuyimu/TVBOX-/main/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/%E6%8E%A8%E8%8D%90%E5%8C%85jar/%E9%A5%AD%E5%9B%A2%E5%BD",
         "status": 0,
@@ -303,7 +297,7 @@
         "retry_status": 0
       },
       {
-        "url": "https://raw.iqiq.io/xianyuyimu/TVBOX-/main/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/%E5%8A%A8%E6%BC%AB%E5%8C%85jar/%E6%A8%B1%E8%8A%B1%E5%8A",
+        "url": "https://raw.iqiq.io/xianyuyimu/TVBOX-/main/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/%E5%93%94%E6%BB%B4%E5%BD%B1%E8%A7%86.jar",
         "status": 0,
         "ok": false,
         "fail_kind": "transient",
@@ -311,58 +305,12 @@
         "retry_status": 0
       },
       {
-        "url": "https://raw.iqiq.io/xianyuyimu/TVBOX-/main/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/%E4%BD%8E%E7%AB%AF.jar",
+        "url": "https://raw.iqiq.io/xianyuyimu/TVBOX-/main/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/%E5%A8%B1%E4%B9%90jar/%E8%81%9A%E7%9F%AD%E8%A7%86%E9%A2",
         "status": 0,
         "ok": false,
         "fail_kind": "transient",
         "retried": true,
         "retry_status": 0
-      },
-      {
-        "url": "https://raw.iqiq.io/xianyuyimu/TVBOX-/main/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/%E7%BD%91%E7%9B%98jar/%E5%B0%8F%E7%BA%B8%E6%9D%A11.jar",
-        "status": 0,
-        "ok": false,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 0
-      },
-      {
-        "url": "https://raw.iqiq.io/xianyuyimu/TVBOX-/main/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/%E7%BD%91%E7%9B%98jar/up%E2%98%81%EF%B8%8F.jar",
-        "status": 0,
-        "ok": false,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 0
-      },
-      {
-        "url": "https://raw.iqiq.io/xianyuyimu/TVBOX-/main/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/%E6%8E%A8%E8%8D%90%E5%8C%85jar/cokemv%E5%BD%B1%E8%A7%86",
-        "status": 0,
-        "ok": false,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 0
-      },
-      {
-        "url": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
-        "status": 200,
-        "ok": false,
-        "fail_kind": "hard",
-        "retried": true,
-        "retry_status": 200
-      },
-      {
-        "url": "https://agit.ai/guot54/ygbh/raw/branch/master/JAR/XYQ.jar",
-        "status": 200,
-        "ok": false,
-        "fail_kind": "hard",
-        "retried": true,
-        "retry_status": 200
-      },
-      {
-        "url": "https://v6.gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/custom_spider.jar",
-        "status": 200,
-        "ok": true,
-        "fail_kind": ""
       },
       {
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/Panda.jar",
@@ -373,41 +321,25 @@
         "retry_status": 404
       },
       {
-        "url": "https://gh-proxy.com/raw.githubusercontent.com/CandyMuj/ResourceInterface/main/TVBox/candymuj.jar",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
         "status": 200,
         "ok": true,
         "fail_kind": ""
       },
       {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cyao2q/files/master/jar/Frog.jar",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/jar/182.jar",
         "status": 200,
         "ok": true,
         "fail_kind": ""
       },
       {
-        "url": "https://jihulab.com/Pizazz/tvbox/-/raw/main/danmu.jar",
-        "status": 200,
-        "ok": true,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 200
-      },
-      {
-        "url": "https://jihulab.com/bhjk1/vip/-/raw/main/BHQX.jar",
-        "status": 200,
-        "ok": true,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 200
-      },
-      {
-        "url": "https://qu.ax/tkXa.js",
+        "url": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
         "status": 200,
         "ok": true,
         "fail_kind": ""
       },
       {
-        "url": "https://pan.szfx.top/down.php/c5c866ed8f092c350477cf7727137bd3.jar",
+        "url": "https://raw.iqiq.io/xianyuyimu/TVBOX-/main/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/%E6%8E%A8%E8%8D%90%E5%8C%85jar/%E8%93%9D%E5%85%89.jar",
         "status": 0,
         "ok": false,
         "fail_kind": "transient",
@@ -415,73 +347,95 @@
         "retry_status": 0
       },
       {
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/ufwsss/pizazzgytvbox/main/spider.jar",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar",
         "status": 200,
         "ok": true,
-        "fail_kind": "transient",
+        "fail_kind": ""
+      },
+      {
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/P4.jar",
+        "status": 404,
+        "ok": false,
+        "fail_kind": "hard",
         "retried": true,
-        "retry_status": 200
+        "retry_status": 404
+      },
+      {
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/jar/xbpq (3).jar",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
+      },
+      {
+        "url": "https://qu.ax/rski.js",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
+      },
+      {
+        "url": "https://android.lushunming.qzz.io/jar/custom_spider.jar",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
+      },
+      {
+        "url": "https://qiniu.gongxueyun.com/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
+      },
+      {
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/25175/tvyuan/master/xyqxbpq.jar",
+        "status": 404,
+        "ok": false,
+        "fail_kind": "hard",
+        "retried": true,
+        "retry_status": 404
+      },
+      {
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/25175/tvyuan/master/dokilwss.jar",
+        "status": 404,
+        "ok": false,
+        "fail_kind": "hard",
+        "retried": true,
+        "retry_status": 404
       },
       {
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/25175/tvyuan/master/lib/spider.jar",
-        "status": 0,
+        "status": 404,
         "ok": false,
-        "fail_kind": "transient",
+        "fail_kind": "hard",
         "retried": true,
         "retry_status": 404
       },
       {
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/25175/tvyuan/master/yt.jar",
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/25175/tvyuan/master/lib/pg.jar",
+        "status": 404,
+        "ok": false,
+        "fail_kind": "hard",
+        "retried": true,
+        "retry_status": 404
+      },
+      {
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/fix230320.jar",
+        "status": 404,
+        "ok": false,
+        "fail_kind": "hard",
+        "retried": true,
+        "retry_status": 404
+      },
+      {
+        "url": "https://zl.wpscdn.cn/2026/06/18/space_img/3c75da06-54f9-4e41-8f3a-57ce390c889e.png",
         "status": 0,
         "ok": false,
         "fail_kind": "transient",
         "retried": true,
-        "retry_status": 404
+        "retry_status": 0
       }
     ],
     "ext": [
       {
-        "url": "https://agit.ai/fantaiying/dr_py/raw/branch/main/js/斗鱼直播.js",
-        "status": 200,
-        "ok": true,
-        "fail_kind": ""
-      },
-      {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/热播之家.js",
-        "status": 200,
-        "ok": true,
-        "fail_kind": ""
-      },
-      {
-        "url": "https://lgyy.tv/vodshow/{cateId}--------{catePg}---.html",
-        "status": 0,
-        "ok": false,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 0
-      },
-      {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/私人影院.js",
-        "status": 200,
-        "ok": true,
-        "fail_kind": ""
-      },
-      {
-        "url": "http://165.99.42.137:5432|1234567890987654",
-        "status": 0,
-        "ok": false,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 0
-      },
-      {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/米爱影视.json",
-        "status": 200,
-        "ok": true,
-        "fail_kind": ""
-      },
-      {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json$$$https:/www.80yy3.com/$$$1$$$./lib/wogg.j",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ufwsss/pizazzgytvbox/main/JS/曲奇动漫.js",
         "status": 404,
         "ok": false,
         "fail_kind": "hard",
@@ -489,41 +443,13 @@
         "retry_status": 404
       },
       {
-        "url": "https://app.95112475.xyz|5a9w6x58dsq6z3a6",
-        "status": 0,
-        "ok": false,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 0
-      },
-      {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/起飞影视.json",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/小宝影院[飞].js",
         "status": 200,
         "ok": true,
         "fail_kind": ""
       },
       {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js/子子影视.js",
-        "status": 200,
-        "ok": true,
-        "fail_kind": ""
-      },
-      {
-        "url": "https://raw.iqiq.io/xianyuyimu/TVBOX-/main/一木源/JSON/XB包/789.json",
-        "status": 0,
-        "ok": false,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 0
-      },
-      {
-        "url": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/js/MGSP.js",
-        "status": 200,
-        "ok": true,
-        "fail_kind": ""
-      },
-      {
-        "url": "https://raw.liucn.cc/box/lib/短视频.js",
+        "url": "https://gitlab.com/noimank/tvbox/-/raw/main/conf/alist.json",
         "status": 404,
         "ok": false,
         "fail_kind": "hard",
@@ -531,64 +457,122 @@
         "retry_status": 404
       },
       {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js/A8音乐.js",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js/drpy.js",
         "status": 200,
         "ok": true,
         "fail_kind": ""
       },
       {
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/hccx/爱看影视.json",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/美益达[V2].js",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
+      },
+      {
+        "url": "http://app.qianju.cc/api.php/v1.vod",
         "status": 0,
         "ok": false,
         "fail_kind": "transient",
         "retried": true,
+        "retry_status": 0
+      },
+      {
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ne7359/tvurl/main/XBPQ/秋霞.json",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
+      },
+      {
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ne7359/tvurl/main/lib/token.json$$$./json/pikpakclass.json$$$./json/pikpakc",
+        "status": 404,
+        "ok": false,
+        "fail_kind": "hard",
+        "retried": true,
         "retry_status": 404
       },
       {
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js/91free.js",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/素白白.js",
         "status": 200,
         "ok": true,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 200
+        "fail_kind": ""
       },
       {
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js/凌云影视.js",
+        "url": "https://cj.rycjapi.com/api.php/provide/vod/",
         "status": 200,
         "ok": true,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 200
+        "fail_kind": ""
       },
       {
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js/看了么.js",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js/听书网.js",
         "status": 200,
         "ok": true,
-        "fail_kind": "transient",
-        "retried": true,
-        "retry_status": 200
+        "fail_kind": ""
       },
       {
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/美剧网.js",
-        "status": 200,
-        "ok": true,
-        "fail_kind": "transient",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ne7359/tvurl/main/lib/token.json$$$https:/gaoqing.la/$$$proxy$$$1",
+        "status": 404,
+        "ok": false,
+        "fail_kind": "hard",
         "retried": true,
-        "retry_status": 200
+        "retry_status": 404
       },
       {
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js/厂长资源.js",
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js/看韩剧.js",
         "status": 200,
         "ok": true,
-        "fail_kind": "transient",
+        "fail_kind": ""
+      },
+      {
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/Inliang/tvbox/main/hccx/真不卡影视.json",
+        "status": 404,
+        "ok": false,
+        "fail_kind": "hard",
         "retried": true,
-        "retry_status": 200
+        "retry_status": 404
+      },
+      {
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/qist/tvbox/master/js/小狗影院.js",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
+      },
+      {
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/批哩㕷哩.json",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
+      },
+      {
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/qist/tvbox/master/js/新闪雷.js",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
+      },
+      {
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/小鹿影视.json",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
+      },
+      {
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/Inliang/tvbox/main/libs/hccx/兄弟.json",
+        "status": 404,
+        "ok": false,
+        "fail_kind": "hard",
+        "retried": true,
+        "retry_status": 404
+      },
+      {
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/qist/tvbox/master/js/徕米TV.js",
+        "status": 200,
+        "ok": true,
+        "fail_kind": ""
       }
     ]
   },
   "sample_rates": {
-    "jar": 0.25,
-    "ext": 0.4
+    "jar": 0.4,
+    "ext": 0.65
   },
   "sample_rates_final": {
     "jar": 0.4,
@@ -596,26 +580,26 @@
   },
   "sample_retry": {
     "ext": {
-      "tried": 12,
-      "rescued": 5
+      "tried": 7,
+      "rescued": 0
     },
     "jar": {
-      "tried": 15,
-      "rescued": 3
+      "tried": 12,
+      "rescued": 0
     }
   },
   "sample_delta_pp": {
-    "jar": -5.0,
-    "ext": -5.0
+    "jar": 0.0,
+    "ext": 0.0
   },
   "sample_drop_warning": {
     "jar": false,
     "ext": false
   },
-  "sites": 4622,
+  "sites": 4620,
   "raw_links": {
     "direct": 0,
-    "total": 15456,
+    "total": 15406,
     "ratio": 0.0,
     "mirror_applied": true,
     "mirrors": [
@@ -627,12 +611,12 @@
   },
   "inputs": {
     "prev_rates": {
-      "jar": 0.3,
-      "ext": 0.45
+      "jar": 0.25,
+      "ext": 0.4
     },
     "prev_rates_final": {
-      "jar": 0.35,
-      "ext": 0.6
+      "jar": 0.4,
+      "ext": 0.65
     },
     "prev_basis": "sample_rates_final（缺失时退回 sample_rates 首轮口径，退回时不给 delta_pp：首轮口径只会偏低，相减会掩盖真实跌幅）",
     "sample_rates_final": {
@@ -641,12 +625,12 @@
     },
     "sample_retry": {
       "ext": {
-        "tried": 12,
-        "rescued": 5
+        "tried": 7,
+        "rescued": 0
       },
       "jar": {
-        "tried": 15,
-        "rescued": 3
+        "tried": 12,
+        "rescued": 0
       }
     },
     "need_threshold": {

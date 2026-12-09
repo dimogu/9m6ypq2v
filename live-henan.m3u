@@ -1,53 +1,57 @@
 #EXTM3U
-# 河南台实测可播线路 · 2026-12-08 生成 · 25 条线路 / 12 个频道
+# 河南台实测可播线路 · 2026-12-09 生成 · 27 条线路 / 12 个频道
 # 同名频道按「·2」「·3」编号，播放失败时逐条切换
 #EXTINF:-1 tvg-name="河南卫视" group-title="河南",河南卫视
 http://27.129.145.110:4433/hls/33/index.m3u8
 #EXTINF:-1 tvg-name="河南卫视" group-title="河南",河南卫视·2
-http://zh.sqitv.com:888/hls/33/index.m3u8
-#EXTINF:-1 tvg-name="河南卫视" group-title="河南",河南卫视·3
 http://111.61.236.247:9081/hls/33/index.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="河南",河南卫视·3
+http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河南卫视" group-title="河南",河南卫视·4
-http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河南卫视" group-title="河南",河南卫视·5
 http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="河南卫视" group-title="河南",河南卫视·5
+http://61.136.172.236:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河南卫视" group-title="河南",河南卫视·6
-http://182.91.124.224:8801/tsfile/live/1063_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="河南卫视高清" group-title="河南",河南卫视高清
-http://110.72.64.79:808/hls/49/index.m3u8
+http://125.42.150.191:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河南梨园频道" group-title="河南",河南梨园频道
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481
-#EXTINF:-1 tvg-name="河南卫视HD" group-title="河南",河南卫视HD
-http://120.76.248.139/live/bfgd/4200000339.m3u8
 #EXTINF:-1 tvg-name="河南民生" group-title="河南",河南民生
 http://39.165.39.49:85/tsfile/live/1109_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="河南民生" group-title="河南",河南民生·2
-http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=c5ad7dbd7dd3caf8aae4a22fd67e1b95&wsTime=1796724213
-#EXTINF:-1 tvg-name="河南乡村频道" group-title="河南",河南乡村频道
-http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=b7f7457ad1902ad2a1a658fd31d019cd&wsTime=1796724213
+http://182.114.48.215:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河南民生" group-title="河南",河南民生·3
+http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=c0c6ee97e53c75764280cd64b7349341&wsTime=1796803402
 #EXTINF:-1 tvg-name="河南戏曲" group-title="河南",河南戏曲
 http://221.13.234.112:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河南戏曲" group-title="河南",河南戏曲·2
-http://221.13.234.105:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河南新闻" group-title="河南",河南新闻
-https://hngd-cdn-hls-pull-tx-1.hntv.tv/saas_live/6b74358e0b514f8bbe95640403a91445/playlist.m3u8?wsSecret=f0f60173cd9c52c693cc5aec0f98138d&wsTime=1978133090
+http://182.114.48.215:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河南新闻" group-title="河南",河南新闻·2
-http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=96c425d6e7a2df0386865b4151a0884b&wsTime=1796724213
+https://hngd-cdn-hls-pull-tx-1.hntv.tv/saas_live/6b74358e0b514f8bbe95640403a91445/playlist.m3u8?wsSecret=f0f60173cd9c52c693cc5aec0f98138d&wsTime=1978133090
+#EXTINF:-1 tvg-name="河南法制报道" group-title="河南",河南法制报道
+http://182.114.48.215:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河南电视剧" group-title="河南",河南电视剧
+http://182.114.48.215:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河南电视剧" group-title="河南",河南电视剧·2
+http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=68db4e00035122093e6bacfa247a1dd3&wsTime=1796803402
 #EXTINF:-1 tvg-name="河南都市" group-title="河南",河南都市
 http://39.165.39.49:85/tsfile/live/1106_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="河南都市" group-title="河南",河南都市·2
-http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=7de105fd465ee7b5366dbe163a16f234&wsTime=1796724213
+http://zzssw01.55555.io:9901/tsfile/live/1002_1.m3u8
 #EXTINF:-1 tvg-name="河南都市" group-title="河南",河南都市·3
+http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=ff6443166cc667f79202838cf5bda68d&wsTime=1796803402
+#EXTINF:-1 tvg-name="河南都市" group-title="河南",河南都市·4
 http://123.207.224.130:123/henan/henan.php?id=hnds
+#EXTINF:-1 tvg-name="河南都市报道" group-title="河南",河南都市报道
+http://182.114.48.215:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河南公共" group-title="河南",河南公共
-http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=543c30b1953af70551e3c16954310594&wsTime=1796724213
+http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=c57efc56c9cf6695bf20dd5721762558&wsTime=1796803402
 #EXTINF:-1 tvg-name="河南公共" group-title="河南",河南公共·2
 http://45.192.97.170:8880/play/6292.m3u8
 #EXTINF:-1 tvg-name="河南公共" group-title="河南",河南公共·3
-http://121.199.48.54/live1/hatv.m3u8?id=hatv8&usign=vhZteAfbzOpLsCZ5OQMUMQ
-#EXTINF:-1 tvg-name="河南电视剧" group-title="河南",河南电视剧
-http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=6c562a32b28931006516496856c84698&wsTime=1796724213
+http://121.199.48.54/live1/hatv.m3u8?id=hatv8&usign=6QpMOkhuhpfYPUWX5wlnnA
 #EXTINF:-1 tvg-name="河南乡村" group-title="河南",河南乡村
 http://45.192.97.170:8880/play/6293.m3u8
 #EXTINF:-1 tvg-name="河南乡村" group-title="河南",河南乡村·2
-http://121.199.48.54/live1/hatv.m3u8?id=hatv9&usign=vhZteAfbzOpLsCZ5OQMUMQ
+http://121.199.48.54/live1/hatv.m3u8?id=hatv9&usign=6QpMOkhuhpfYPUWX5wlnnA
+#EXTINF:-1 tvg-name="河南乡村频道" group-title="河南",河南乡村频道
+http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=51a33a45b1897a4cda91ce233ed33669&wsTime=1796803402
