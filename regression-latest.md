@@ -3,7 +3,7 @@
 把九轮迭代里真实出现过的故障逐条复核，确认修复仍在、防线没被绕过。
 默认离线，`--online` 追加线上线路比对；判定环境：github-actions。
 
-**结果：107 项检查，107 项通过，0 项未通过（其中阻断 0 项），0 项跳过 —— 全部通过**
+**结果：107 项检查，106 项通过，1 项未通过（其中阻断 1 项），0 项跳过 —— 存在需处理项**
 
 ## 产物契约
 
@@ -13,9 +13,9 @@
 | A02 | 第九轮：导入报 IllegalStateException | style / header 不得是 JSON 对象 | ✅ 通过 | 0 处对象型 style/header（不会抛 IllegalStateException） |
 | A03 | 第九轮 / 第三轮 / 类型契约修复 | 类型契约：sites/parses.type 整数、lives.type 字符串、playerType/gridview 非字符串 | ✅ 通过 | playerType/gridview 为整数，sites/parses.type 为整数，lives.type 为字符串 |
 | A04 | 第九轮：播放期 NullPointerException(String.trim()) | 裸 trim 的 String 字段不得缺失 / null / 非字符串 | ✅ 通过 | 客户端会裸 trim() 的字段全部非 null（不会 NPE 闪退） |
-| A05 | 第六轮：图片被当 spider jar（352 站） | jar 不得指向确认是图片 / 网页的地址 | ✅ 通过 | 0 个确认非 jar 的地址（3973 个媒体后缀的地址已核实内容是 jar） |
+| A05 | 第六轮：图片被当 spider jar（352 站） | jar 不得指向确认是图片 / 网页的地址 | ✅ 通过 | 0 个确认非 jar 的地址（3559 个媒体后缀的地址已核实内容是 jar） |
 | A06 | 第五轮：jar 字段带前后空格（26 站） | jar 值必须已 strip | ✅ 通过 | jar 值无前后空白（不会被误判缺 jar / 拉 404） |
-| A07 | 第一轮：csp 爬虫节点没有 jar | csp 站点缺 jar 比例不超过 30% | ✅ 通过 | 0/3199 个 csp 站点缺 jar（上游本身可能没写，阈值 30%） |
+| A07 | 第一轮：csp 爬虫节点没有 jar | csp 站点缺 jar 比例不超过 30% | ✅ 通过 | 0/3183 个 csp 站点缺 jar（上游本身可能没写，阈值 30%） |
 | A08 | 合并坑：上游相对路径未绝对化 | api/jar/ext/url 不得是相对路径 | ✅ 通过 | 0 处 ./ ../ 相对路径 |
 | A09 | 第九轮：yw88075 相对仓库根拼错（138 站首页空白） | 无相邻重复路径段（跳过 raw 的 owner/repo 同名） | ✅ 通过 | 0 处 XBPQ/XBPQ 类基准拼错 |
 | A10 | 第八轮：换皮名 / raw-jsdelivr-gh-proxy 别名重复 | 站点 / 直播 / 解析按内容指向去重 | ✅ 通过 | 10 份配置按内容指向判重后均无重复 |
@@ -40,12 +40,12 @@
 | B07 | 第九轮：choose_base 第三列修相对仓库根的路径 | sources.txt 格式合法且源数量未塌 | ✅ 通过 | 40 个上游源，格式异常 0 条 |
 | B08 | 第十轮：关键词外置 / 生成物本地只读 | blocklist 非空、.gitignore 覆盖、local_readonly 在位 | ✅ 通过 | blocklist / .gitignore / local_readonly.py 三项齐全 |
 | B09 | 各轮修复必须有硬断言守着，不能只靠文档 | assertions.py 覆盖全部关键回归防线 | ✅ 通过 | 18 条关键硬断言全部在位 |
-| B10 | 每日保险丝结果 | 当日回归断言已通过 | ✅ 通过 | date=2026-12-10 / passed=True，50 项检查，失败 [] |
+| B10 | 每日保险丝结果 | 当日回归断言已通过 | ✅ 通过 | date=2026-12-10 / passed=True，49 项检查，失败 [] |
 | B11 | 第十轮：误杀率 52% 证明单日判定不可信 | quality.json 保留多日历史与抽样基线 | ✅ 通过 | 多日历史 / 连败 / 抽样基线字段齐全（14 天） |
 | B12 | 第九轮：README 要求 Pages 主线路；健康页给无版本 CDN 链接 | README 主线路 Pages / health.py 直链带 @main | ✅ 通过 | README 主推 Pages、无无版本号 CDN 直链；健康页直链均带 @main |
 | B13 | 本轮：健康页 </table> 写在 for 循环体内（线上 33 闭合 / 5 开标签） | 生成的健康页 HTML 表格标签平衡 | ✅ 通过 | 源码静态检查：10 个表格闭合均在循环外 |
 | B14 | 每轮交付前的基础检查 | 全部 scripts/*.py 可编译 | ✅ 通过 | 44 个脚本全部编译通过 |
-| B15 | 本轮：tag 复用时指针 commit 写成当前 HEAD、与不可变 tag 不一致 | stable.json 的 commit 指向 tag 实际提交 | ✅ 通过 | tag=stable-20261209 / 指针 commit=5f6e2f9320 / tag 实际=5f6e2f9320 |
+| B15 | 本轮：tag 复用时指针 commit 写成当前 HEAD、与不可变 tag 不一致 | stable.json 的 commit 指向 tag 实际提交 | ✅ 通过 | tag=stable-20261210 / 指针 commit=d0f075fafc / tag 实际=d0f075fafc |
 | B16 | 本轮：lives/parses 半量兜底误伤设计内解析截断（已被断言拦下） | polish 的集合兜底只在被清空时触发 | ✅ 通过 | 兜底只判「清空」，不会把 parse_cap 的配额截断当异常回退 |
 | B17 | 本轮：上游改版返回 JSON 数组让整个每日构建崩溃 | build.py 对非对象 JSON 与非法 URL 有兜底 | ✅ 通过 | 非 dict JSON 跳过该源 + fetch 先 percent-encode，单源坏数据不再拖垮整天构建 |
 | B18 | 本轮：`or len(body) > 0` 让可播率判定完全失效（虚高） | play_probe 媒体判定排除 HTML | ✅ 通过 | 纯魔数白名单（#EXTM3U/ftyp/FLV/TS188），HTML 错误页天然不匹配；不再「任何非空 200 都算媒体」 |
@@ -108,7 +108,7 @@
 | B83 | 2026-12-03 停更修复后首轮发版，健康页结构校验把直播发现采纳的上游固定版本直链（raw.githubusercontent.com/.../<40hex>/...）误判为私有提交 SHA，卡在发布前最后一道门禁 | PROVENANCE 40hex 兜底只放行 http(s) URL 内的值，裸 SHA 仍拦 | ✅ 通过 | URL 内 40hex 放行，裸提交 SHA / 裸文本仍硬拦 |
 | B84 | 2026-12-03 停更修复后第二轮：live_audit_state_sane只盯状态里的 dead/bad_streak，把本轮没测到、残留旧计数的源误判成「已判死却没从 lives 剔除」，连续两轮硬拦发版 | 淘汰判据与 live_audit.apply 同口径（streak + 本轮 health） | ✅ 通过 | 淘汰闭环按本轮 health 对齐，旧 streak 不误拦 |
 | B85 | 2026-12-04 修好又坏：12-03 让断言认组关键词后，12-04 起 7 天筛选把 pins 和组关键词一条不剩全筛掉，前 10 再无置顶，连续 6 天硬拦不发版 | 稳定版整份无置顶候选时按 pins 顺序补一条，只补一条不撞组约束，如实标注且不放宽筛选判据 | ✅ 通过 | 置顶全丢才补一条并如实标注，其余判据不变 |
-| B86 | 用户更正：成人链接是森林(TV采集 slapibf.com)/辣椒FQ(apilj.com)，上一轮报错名字世界搜索/垃圾fq 已撤；误删风险在裸「森林」和裸「fq」 | 按两域名兜底清同源变体，保留 csp 森林影视站与番茄站，撤掉报错名字 | ✅ 通过 | 森林/辣椒按域名兜底命中（含同源变体），csp 森林影视站/番茄站/色猫零误伤，报错名字已撤 |
+| B86 | 用户更正：成人链接是森林(TV采集 slapibf.com)/辣椒FQ(apilj.com)，上一轮报错名字世界搜索/垃圾fq 已撤；误删风险在裸「森林」和裸「fq」 | 按两域名兜底清同源变体，保留 csp 森林影视站与番茄站，撤掉报错名字 | ❌ 未通过 | 番茄动漫被误删 |
 | B87 | 2026-12-06 借鉴 awesome-zhuiju-free 的四项机制 | 受限与不可达分开记、Range 只取前 512 字节、坏输入前置报错、人工确认才收录 | ✅ 通过 | 三态分级/Range 探测/前置校验/人工审核流齐备，空白名单零影响且不绕过门禁 |
 | B88 | 用户补报最大点播/最大资源/影视建安三条垃圾线路（12-06） | 按 zuidazy.me / zuidapi.com 域名和 jacloudapi.php 路径兜底清 4 条，不写裸词 | ✅ 通过 | 三条按域名/路径兜底、4 条同源全拦、零误伤 |
 | B89 | 2026-12-09 借鉴 Summer-Tv 的站点质量分/时间衰减/连续失败降权/SPS 真实分辨率 | 质量分只做同档内细排、不改四档与置顶；衰减 30 天半衰、连续失败只降权不删站 | ✅ 通过 | 贝叶斯平滑/速度系数/30天半衰期/连续失败降权/只标注不删站/无状态零影响 全部成立 |
@@ -121,6 +121,10 @@
 | B77 | 2026-11-18 全面审核：sync_tag 排在 PATCH 主分支之后，tag API 重试耗尽抛 SystemExit 会让整个 mirror step 失败，其后自检/源码仓 push/CDN 全被跳过，留下「配置已发布但 tag/CDN/源码仓没跟上」的中间态 | sync_tag 降级为 warning（可下轮幂等补建）；收尾四步改 always() && mirror 成功；post_publish 增加 tag 存在性只读校验 | ✅ 通过 | sync_tag 非致命 + 收尾解耦 + tag 校验 |
 | B78 | 2026-11-18 全面审核：等距抽样 int(i*step) 在 N=n+1（21 组抽 20）时漏掉末位频道，偏差方向固定（永远漏末尾地方台）使可播率估计偏高 | even_indices 用 round(i*(N-1)/(n-1)) 覆盖首尾，pick_channels 与 spread_groups 共用唯一口径 | ✅ 通过 | 等距抽样首尾覆盖（21 抽 20 含末位） |
 | B79 | 2026-11-18 全面审核：首站空白类目探测默认 limit=32 而输入 tree 上限60，33+ 位的空白父级漏剔；真实分类 >60 写不进 categories，FongMi 少显示 | 探测上限与写入上限都放宽到 200，首站显式按 len(tree) 全覆盖 | ✅ 通过 | 类目上限放宽到 200、首站探测全覆盖 |
+
+## 未通过明细
+
+- **B86 按两域名兜底清同源变体，保留 csp 森林影视站与番茄站，撤掉报错名字**（阻断）：番茄动漫被误删
 
 ---
 

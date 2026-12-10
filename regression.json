@@ -2,16 +2,18 @@
   "date": "2026-12-10",
   "env": {
     "env": "github-actions",
-    "run": "ba21fd20195d",
+    "run": "223c7f586fbd",
     "proxy": false,
-    "generated": "2026-12-10 14:56:03 UTC"
+    "generated": "2026-12-10 16:19:40 UTC"
   },
-  "passed": true,
+  "passed": false,
   "total": 107,
-  "ok": 107,
-  "failed": 0,
+  "ok": 106,
+  "failed": 1,
   "skipped": 0,
-  "hard_failed": [],
+  "hard_failed": [
+    "B86"
+  ],
   "checks": [
     {
       "id": "A01",
@@ -55,7 +57,7 @@
       "origin": "第六轮：图片被当 spider jar（352 站）",
       "title": "jar 不得指向确认是图片 / 网页的地址",
       "ok": true,
-      "detail": "0 个确认非 jar 的地址（3973 个媒体后缀的地址已核实内容是 jar）",
+      "detail": "0 个确认非 jar 的地址（3559 个媒体后缀的地址已核实内容是 jar）",
       "critical": true
     },
     {
@@ -73,7 +75,7 @@
       "origin": "第一轮：csp 爬虫节点没有 jar",
       "title": "csp 站点缺 jar 比例不超过 30%",
       "ok": true,
-      "detail": "0/3199 个 csp 站点缺 jar（上游本身可能没写，阈值 30%）",
+      "detail": "0/3183 个 csp 站点缺 jar（上游本身可能没写，阈值 30%）",
       "critical": true
     },
     {
@@ -253,7 +255,7 @@
       "origin": "每日保险丝结果",
       "title": "当日回归断言已通过",
       "ok": true,
-      "detail": "date=2026-12-10 / passed=True，50 项检查，失败 []",
+      "detail": "date=2026-12-10 / passed=True，49 项检查，失败 []",
       "critical": true
     },
     {
@@ -298,7 +300,7 @@
       "origin": "本轮：tag 复用时指针 commit 写成当前 HEAD、与不可变 tag 不一致",
       "title": "stable.json 的 commit 指向 tag 实际提交",
       "ok": true,
-      "detail": "tag=stable-20261209 / 指针 commit=5f6e2f9320 / tag 实际=5f6e2f9320",
+      "detail": "tag=stable-20261210 / 指针 commit=d0f075fafc / tag 实际=d0f075fafc",
       "critical": true
     },
     {
@@ -864,8 +866,8 @@
       "group": "构建链路",
       "origin": "用户更正：成人链接是森林(TV采集 slapibf.com)/辣椒FQ(apilj.com)，上一轮报错名字世界搜索/垃圾fq 已撤；误删风险在裸「森林」和裸「fq」",
       "title": "按两域名兜底清同源变体，保留 csp 森林影视站与番茄站，撤掉报错名字",
-      "ok": true,
-      "detail": "森林/辣椒按域名兜底命中（含同源变体），csp 森林影视站/番茄站/色猫零误伤，报错名字已撤",
+      "ok": false,
+      "detail": "番茄动漫被误删",
       "critical": true
     },
     {
