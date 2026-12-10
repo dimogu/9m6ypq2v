@@ -4,9 +4,9 @@
   "metric_version": "2026-11-18",
   "env": {
     "env": "github-actions",
-    "run": "223c7f586fbd",
+    "run": "4dd8c4fc6420",
     "proxy": false,
-    "generated": "2026-12-10 16:19:42 UTC"
+    "generated": "2026-12-10 16:53:56 UTC"
   },
   "versions": [
     {
@@ -17,7 +17,7 @@
       "sites": 120,
       "first_site": "🍀┃非凡┃资源",
       "home_first": null,
-      "bytes": 170677,
+      "bytes": 170404,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-quality.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-quality.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox-quality.json"
@@ -30,7 +30,7 @@
       "sites": 120,
       "first_site": "🍀┃非凡┃资源",
       "home_first": null,
-      "bytes": 164800,
+      "bytes": 164446,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-quality-nojar.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-quality-nojar.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox-quality-nojar.json"
@@ -40,10 +40,10 @@
       "label": "国内极速版",
       "note": "国内直连、无 spider jar、最多取前 120 个，老盒子开屏最快",
       "badge": "",
-      "sites": 107,
+      "sites": 109,
       "first_site": "🍀┃非凡┃资源",
       "home_first": null,
-      "bytes": 101570,
+      "bytes": 101167,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-cn-fast.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-cn-fast.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox-cn-fast.json"
@@ -53,10 +53,10 @@
       "label": "7 天稳定版",
       "note": "近 7 天多次可用且当前无连败，不追新源、不随上游抖动",
       "badge": "",
-      "sites": 1120,
+      "sites": 961,
       "first_site": "非凡影院(神马) · cms.feifan12.",
       "home_first": null,
-      "bytes": 503948,
+      "bytes": 453126,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-stable7.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-stable7.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox-stable7.json"
@@ -66,10 +66,10 @@
       "label": "全量 + 首页优先",
       "note": "功能最全，推荐桌面/高性能盒子",
       "badge": "",
-      "sites": 4303,
+      "sites": 4300,
       "first_site": "🍀┃非凡┃资源",
-      "home_first": 1782,
-      "bytes": 1522436,
+      "home_first": 1822,
+      "bytes": 1521464,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-full-homefirst.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-full-homefirst.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox-full-homefirst.json"
@@ -79,10 +79,10 @@
       "label": "精简 + 首页优先",
       "note": "不依赖 spider jar，低性能盒子首选",
       "badge": "",
-      "sites": 1111,
+      "sites": 1109,
       "first_site": "🍀┃非凡┃资源",
-      "home_first": 90,
-      "bytes": 366990,
+      "home_first": 93,
+      "bytes": 365939,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-lite-homefirst.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-lite-homefirst.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox-lite-homefirst.json"
@@ -94,8 +94,8 @@
       "badge": "",
       "sites": 355,
       "first_site": "🍀┃非凡┃资源",
-      "home_first": 90,
-      "bytes": 149848,
+      "home_first": 93,
+      "bytes": 149294,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-network-homefirst.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-network-homefirst.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox-network-homefirst.json"
@@ -105,10 +105,10 @@
       "label": "首页版",
       "note": "只保留能出主界面推荐的节点",
       "badge": "",
-      "sites": 1782,
+      "sites": 1822,
       "first_site": "🍀┃非凡┃资源",
       "home_first": null,
-      "bytes": 722222,
+      "bytes": 736091,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-home.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-home.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox-home.json"
@@ -118,10 +118,10 @@
       "label": "全量（原序）",
       "note": "全部节点，原始顺序",
       "badge": "",
-      "sites": 4303,
+      "sites": 4300,
       "first_site": "🍀┃非凡┃资源",
       "home_first": null,
-      "bytes": 1521908,
+      "bytes": 1521029,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox.json"
@@ -131,10 +131,10 @@
       "label": "精简（原序）",
       "note": "仅 http 站点",
       "badge": "",
-      "sites": 1111,
+      "sites": 1109,
       "first_site": "🍀┃非凡┃资源",
       "home_first": null,
-      "bytes": 366612,
+      "bytes": 365635,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-lite.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-lite.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox-lite.json"
@@ -147,7 +147,7 @@
       "sites": 355,
       "first_site": "🍀┃非凡┃资源",
       "home_first": null,
-      "bytes": 149485,
+      "bytes": 149005,
       "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-network.json",
       "mirror": "https://fastly.jsdelivr.net/gh/dimogu/9m6ypq2v@main/tvbox-network.json",
       "pages": "https://dimogu.github.io/9m6ypq2v/tvbox-network.json"
@@ -319,7 +319,7 @@
     {
       "tag": "qist/ds",
       "added": 1,
-      "dup": 136,
+      "dup": 132,
       "note": "ok",
       "failed": false,
       "fail_streak": 0,
@@ -336,7 +336,7 @@
     },
     {
       "tag": "qist/jsm",
-      "added": 122,
+      "added": 118,
       "dup": 14,
       "note": "ok",
       "failed": false,
@@ -390,7 +390,7 @@
     },
     {
       "tag": "vod-manual-xiaosa",
-      "added": 94,
+      "added": 93,
       "dup": 0,
       "note": "ok",
       "failed": false,
@@ -520,42 +520,42 @@
     "fish2018"
   ],
   "home_grades": {
-    "unknown": 735,
-    "likely": 1690,
-    "fail": 1786,
+    "unknown": 733,
+    "fail": 1745,
     "ok": 82,
+    "likely": 1730,
     "classes_only": 10
   },
-  "home_inferred": 823,
+  "home_inferred": 821,
   "play": {
-    "sampled": 139,
-    "list_rate": 0.5899,
-    "detail_rate": 0.5683,
-    "play_rate": 0.2014,
-    "play_rate_adjusted": 0.2014,
+    "sampled": 140,
+    "list_rate": 0.5857,
+    "detail_rate": 0.5643,
+    "play_rate": 0.2143,
+    "play_rate_adjusted": 0.2143,
     "play_rate_adjusted_ci": [
-      0.2014,
-      0.2014
+      0.2143,
+      0.2143
     ],
     "coverage": {
-      "total_sites": 4303,
-      "cms_sites": 139,
-      "cms_share": 0.0323,
-      "sampled": 139,
+      "total_sites": 4300,
+      "cms_sites": 140,
+      "cms_share": 0.0326,
+      "sampled": 140,
       "sampled_share_of_cms": 1.0,
       "weight_covered": 1.0,
       "strata": {
         "home_ok": {
-          "population": 92,
-          "sampled": 92,
-          "playable": 27,
-          "rate": 0.2935
+          "population": 95,
+          "sampled": 95,
+          "playable": 29,
+          "rate": 0.3053
         },
         "other": {
-          "population": 47,
-          "sampled": 47,
+          "population": 45,
+          "sampled": 45,
           "playable": 1,
-          "rate": 0.0213
+          "rate": 0.0222
         }
       },
       "note": "可播率只覆盖 CMS 接口类站点，spider/jar 与 drpy 站点无法用「列表→详情→播放地址」这条链路验证；抽样按层规模比例分配，加权估计已按层规模还原，权重覆盖率见 weight_covered"
@@ -563,342 +563,17 @@
     "interval_method": "cp-fpc-mc",
     "sampled_sigs": [
       {
-        "sig": "07395a642d1c9c08",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "5c2518ea4eb212e9",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "e747dcadde871e21",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "7bab45d8b2e6233d",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "bb3e1d19c6fb5b1c",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "0b22f158e2f01ece",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "5eaed64959bfcb48",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "35df0a44510d2cb5",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "ffeffe71ce0ac6bd",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "01cf5180cdd3cc2e",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "5df2fde6e008f4d9",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "626ab2fab20297f3",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "2468ecee0e4f54da",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "8f06c7cd494f00af",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "4b317a3923774cd1",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "02b2edc9996d7e06",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "a513837ec5fa06c0",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "787f6df4eb16f1a5",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "c25be5dd236296de",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "26bc5fa2ac1946d1",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "9bab3b2df67e8d47",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "492d482ff2ee9f0a",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
         "sig": "17a8a571eba2cee3",
         "stratum": "home_ok",
         "play": false
       },
       {
-        "sig": "b2ebbbde8695b712",
+        "sig": "4b681d0e397433fb",
         "stratum": "home_ok",
         "play": false
       },
       {
-        "sig": "f4a709dea59c505d",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "92e1ec70c4ad9d06",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "8b414b2ed2b97f52",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "dfac6ce76e9291af",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "e2a3d8c81110eead",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "8130c3401be9650a",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "2f32e45304342653",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "197e01f56a640ea9",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "4f7704bf799ffb38",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "4c02396a0d8a5791",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "2bd7524f9c561941",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "6ecd4309ba4ad11c",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "6315561a2b1ab95e",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "b9cde0ac9a20bcf1",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "cbe60343fc42c80c",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "a0723201ba05943f",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "a046ab8b24a95156",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "e25d2f262ee8e7a6",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "44cdd4b3873eda56",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "a4190e81dec0b06b",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "36bcbc91279ad350",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "ba62eea35ed73f09",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "6230098f4461153a",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "318c3e53e015d8e1",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "8c0ad98802824c4d",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "7656d833e0af3635",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "fdff83f957cf4b57",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "059f8fec45d5bb61",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "15430f4ed47c1761",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "70e3100606aef077",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "c246e666adc671ca",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "717355a54688b354",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "6809c051150e2563",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "921cf5f6a9cc6ae7",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "329ed3be5d1119fa",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "84ea491b54c203b9",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "f57ddfa0a5a59655",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "a01d894917c6b55e",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "aa3f4ae0159039f9",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "23114f43cfd41679",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "65a49b18724d5dde",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "d768f4225209d895",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "2d8f2474e965c4db",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "792a6bae7496264d",
+        "sig": "bb3e1d19c6fb5b1c",
         "stratum": "home_ok",
         "play": false
       },
@@ -908,47 +583,22 @@
         "play": true
       },
       {
-        "sig": "c28f7eb331e33fa8",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "71bdd344c0f21077",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "667f72fb4e29dd16",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "96c549cde1788073",
+        "sig": "0b22f158e2f01ece",
         "stratum": "home_ok",
         "play": true
       },
       {
-        "sig": "4ed3b6c3e5dda441",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "9b0ce53804129c8e",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "18392be35c2a007c",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "8dbecbe39ae4ab3a",
+        "sig": "f57ddfa0a5a59655",
         "stratum": "home_ok",
         "play": false
       },
       {
-        "sig": "6730b9edffa1ed28",
+        "sig": "492d482ff2ee9f0a",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "921cf5f6a9cc6ae7",
         "stratum": "home_ok",
         "play": false
       },
@@ -958,8 +608,53 @@
         "play": false
       },
       {
-        "sig": "82a8ea3611f4d8ee",
-        "stratum": "other",
+        "sig": "9a314cbfb0e94def",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "9d388e62a140ef34",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "44bc7820fa3a0ac6",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "8dbecbe39ae4ab3a",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "8f06c7cd494f00af",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "f71c0ec4aaeafa40",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "02b2edc9996d7e06",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "8d2aa73302b42e54",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "9bab3b2df67e8d47",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "792a6bae7496264d",
+        "stratum": "home_ok",
         "play": false
       },
       {
@@ -968,12 +663,342 @@
         "play": false
       },
       {
-        "sig": "e37b5962414b2860",
+        "sig": "4457ac48350fa2cc",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "96c549cde1788073",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "44cdd4b3873eda56",
         "stratum": "home_ok",
         "play": false
       },
       {
-        "sig": "5e39cf978d252e29",
+        "sig": "c28f7eb331e33fa8",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "d768f4225209d895",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "e8308dac8447d297",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "4f7704bf799ffb38",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "9b0ce53804129c8e",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "5df2fde6e008f4d9",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "e747dcadde871e21",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "17e575bdec2e0319",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "36bcbc91279ad350",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "5c2518ea4eb212e9",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "01cf5180cdd3cc2e",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "b2ebbbde8695b712",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "7656d833e0af3635",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "6315561a2b1ab95e",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "507d328ba3c35336",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "318c3e53e015d8e1",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "667f72fb4e29dd16",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "100724cade0f6fce",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "8130c3401be9650a",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "ffeffe71ce0ac6bd",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "07395a642d1c9c08",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "aa3f4ae0159039f9",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "8c0ad98802824c4d",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "6211c248ecef02e1",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "a0723201ba05943f",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "92e1ec70c4ad9d06",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "70e3100606aef077",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "b9cde0ac9a20bcf1",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "84ea491b54c203b9",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "2bd7524f9c561941",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "a046ab8b24a95156",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "717355a54688b354",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "197e01f56a640ea9",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "2f32e45304342653",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "ddb48b652b30840b",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "2d8f2474e965c4db",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "ffdc0a082b68e74f",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "a513837ec5fa06c0",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "26bc5fa2ac1946d1",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "4b317a3923774cd1",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "f4a709dea59c505d",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "4c02396a0d8a5791",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "5ca17866d2b90253",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "2468ecee0e4f54da",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "71bdd344c0f21077",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "e2a3d8c81110eead",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "23114f43cfd41679",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "e9b2a08e52dbcca2",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "a3bade0d35813f1d",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "7bab45d8b2e6233d",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "a01d894917c6b55e",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "5eaed64959bfcb48",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "6230098f4461153a",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "f8d66d6dd8a2ea27",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "4af353ca2f09b8f8",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "dfac6ce76e9291af",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "8804418588f0b725",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "81d0a997e251f4a7",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "935251cbba42d76a",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "5bac5d26b3d41c09",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "6809c051150e2563",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "733d95178b9fd93b",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "35df0a44510d2cb5",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "a4190e81dec0b06b",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "2e83e2c1b7e2aa21",
         "stratum": "other",
         "play": false
       },
@@ -983,42 +1008,12 @@
         "play": false
       },
       {
-        "sig": "df25e743740b6eea",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "70438a2531ad8b8d",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "8804418588f0b725",
+        "sig": "c246e666adc671ca",
         "stratum": "home_ok",
         "play": false
       },
       {
-        "sig": "4e7ebdaff56837b5",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "ffdc0a082b68e74f",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "43e6871e0db38a4c",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "6211c248ecef02e1",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "268da8e9b6312f23",
+        "sig": "559acdc54e7ec7b2",
         "stratum": "other",
         "play": false
       },
@@ -1028,7 +1023,192 @@
         "play": false
       },
       {
-        "sig": "100724cade0f6fce",
+        "sig": "43e6871e0db38a4c",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "4ed3b6c3e5dda441",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "89ff08bcec435641",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "6ecd4309ba4ad11c",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "2350f571f18afde5",
+        "stratum": "other",
+        "play": true
+      },
+      {
+        "sig": "3a0627f3294fd075",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "e190f5aa0ae8ee1a",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "aa769cc91f85896b",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "1db22e40763a2c57",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "e522b519353985e8",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "2ec2a75c718c6cc7",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "626ab2fab20297f3",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "fce10c9f41464641",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "74320e544218c838",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "5513987de2e4bdcb",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "7ea4f7b9e3950ce3",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "ba62eea35ed73f09",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "1ca698919d30cb6c",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "82a8ea3611f4d8ee",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "5e39cf978d252e29",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "51e572cbc6827eb3",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "15430f4ed47c1761",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "e25d2f262ee8e7a6",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "70438a2531ad8b8d",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "7f9f56e53b1b3a99",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "df25e743740b6eea",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "268da8e9b6312f23",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "b0ef955562fe41f1",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "397df9bc2680c156",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "2f76e256771f549a",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "4e7ebdaff56837b5",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "76a5fa25b092f1c5",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "18392be35c2a007c",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "e37b5962414b2860",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "a6152524c4c92800",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "84bd326243d13cd5",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "194f1fd8d0256b36",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "3e53ea09f39d48c8",
         "stratum": "other",
         "play": false
       },
@@ -1043,187 +1223,12 @@
         "play": false
       },
       {
-        "sig": "4af353ca2f09b8f8",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "84bd326243d13cd5",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "794485f06198ee88",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "5bac5d26b3d41c09",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "559acdc54e7ec7b2",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "81d0a997e251f4a7",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "3e53ea09f39d48c8",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "e190f5aa0ae8ee1a",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "51e572cbc6827eb3",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "74320e544218c838",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "2350f571f18afde5",
-        "stratum": "other",
-        "play": true
-      },
-      {
-        "sig": "7f9f56e53b1b3a99",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "2e83e2c1b7e2aa21",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "194f1fd8d0256b36",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "e8308dac8447d297",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "b0ef955562fe41f1",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "1ca698919d30cb6c",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "f8d66d6dd8a2ea27",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "a6152524c4c92800",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "9919e5173af1b264",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "4457ac48350fa2cc",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "931c2b330c4c63b4",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "e522b519353985e8",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "ddb48b652b30840b",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
         "sig": "c8b8253c0173e501",
         "stratum": "other",
         "play": false
       },
       {
-        "sig": "89ff08bcec435641",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "aa769cc91f85896b",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "44bc7820fa3a0ac6",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "2ec2a75c718c6cc7",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "9a314cbfb0e94def",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "1db22e40763a2c57",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "78195f2354e7d8d1",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "17e575bdec2e0319",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "2f76e256771f549a",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "733d95178b9fd93b",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
         "sig": "9cae9200dffde13d",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "8f4c542cf609e754",
         "stratum": "other",
         "play": false
       },
@@ -1233,17 +1238,17 @@
         "play": true
       },
       {
-        "sig": "83cfb40ff7b87832",
+        "sig": "780e815de5725768",
         "stratum": "other",
         "play": false
       },
       {
-        "sig": "7ea4f7b9e3950ce3",
-        "stratum": "home_ok",
-        "play": true
+        "sig": "8f4c542cf609e754",
+        "stratum": "other",
+        "play": false
       },
       {
-        "sig": "76a5fa25b092f1c5",
+        "sig": "83cfb40ff7b87832",
         "stratum": "other",
         "play": false
       },
@@ -1258,27 +1263,27 @@
         "play": false
       }
     ],
-    "search_rate": 0.4964,
-    "playable": 28,
+    "search_rate": 0.4929,
+    "playable": 30,
     "parses_alive_rate": 0.4,
     "parses_total": 372,
     "weight_covered": 1.0
   },
-  "false_kill_rate": 0.48,
+  "false_kill_rate": 0.54,
   "false_kill_ci": [
-    0.348,
-    0.6149
+    0.404,
+    0.6703
   ],
   "false_kill_checked": 50,
-  "false_kill_failed_total": 1810,
-  "false_kill_estimated": 869,
+  "false_kill_failed_total": 1772,
+  "false_kill_estimated": 957,
   "false_kill_estimated_ci": [
-    629.88,
-    1112.969
+    715.888,
+    1187.7716
   ],
   "raw_links": {
     "direct": 0,
-    "total": 13776,
+    "total": 13627,
     "ratio": 0.0,
     "mirror_applied": true,
     "mirrors": [
@@ -1291,17 +1296,13 @@
   },
   "assert_passed": true,
   "assert_ran": true,
-  "assert_pass_streak": 0,
+  "assert_pass_streak": 8,
   "assert_warnings": [],
   "build": {
     "available": true,
-    "degraded": true,
-    "failed_steps": [
-      "regression"
-    ],
-    "incomplete_steps": [
-      "regression"
-    ],
+    "degraded": false,
+    "failed_steps": [],
+    "incomplete_steps": [],
     "config_steps_failed": [],
     "data_steps_failed": [],
     "steps": {
@@ -1320,14 +1321,14 @@
       "live_discover": "success",
       "live_sites": "success",
       "jar_health": "success",
-      "regression": "failure"
+      "regression": "success"
     },
-    "run": "223c7f586fbd"
+    "run": "4dd8c4fc6420"
   },
   "cdn_stale": null,
   "stable": {
-    "tag": "stable-20261210",
-    "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@stable-20261210/tvbox-full-homefirst.json",
+    "tag": "stable-20261211",
+    "cdn": "https://cdn.jsdelivr.net/gh/dimogu/9m6ypq2v@stable-20261211/tvbox-full-homefirst.json",
     "deprecated_reason": ""
   },
   "trend": [
@@ -1853,49 +1854,49 @@
     },
     {
       "date": "2026-12-10",
-      "sites": 4518,
-      "published": 4303,
-      "lite": 1293,
+      "sites": 4513,
+      "published": 4300,
+      "lite": 1289,
       "network": 473,
-      "home_sites": 1782,
+      "home_sites": 1822,
       "home_ok": 82,
-      "play_rate": 0.2014,
-      "play_rate_adj": 0.2014,
-      "play_cms_share": 0.0323,
+      "play_rate": 0.2143,
+      "play_rate_adj": 0.2143,
+      "play_cms_share": 0.0326,
       "sample_rates": {
-        "jar": 0.4,
-        "ext": 0.4
+        "jar": 0.35,
+        "ext": 0.35
       },
       "sample_rates_final": {
-        "jar": 0.4,
+        "jar": 0.35,
         "ext": 0.4
       },
       "sample_retry": {
         "ext": {
-          "tried": 12,
-          "rescued": 0
+          "tried": 13,
+          "rescued": 1
         },
         "jar": {
-          "tried": 12,
+          "tried": 13,
           "rescued": 0
         }
       },
-      "false_kill_rate": 0.48,
+      "false_kill_rate": 0.54,
       "false_kill_ci": [
-        0.348,
-        0.6149
+        0.404,
+        0.6703
       ],
       "weight_covered": 1.0,
       "metric_version": "2026-11-18",
       "sources_ok": 39,
       "assert_passed": true,
-      "degraded": true
+      "degraded": false
     }
   ],
   "dedupe": {
     "parses_deduped": 600,
     "blocked": {
-      "sites": 758,
+      "sites": 756,
       "lives": 11,
       "parses": 0
     }
@@ -1904,11 +1905,11 @@
     {
       "label": "全量版",
       "file": "tvbox.json",
-      "keys": 1837,
+      "keys": 1834,
       "content_dup": 1,
-      "client_norm": 2822,
-      "ext": 692,
-      "names": 1871,
+      "client_norm": 2815,
+      "ext": 694,
+      "names": 1868,
       "parse_renamed": 62,
       "parse_capped": 0,
       "offshore_live": 130,
@@ -1919,9 +1920,9 @@
       "file": "tvbox-lite.json",
       "keys": 371,
       "content_dup": 1,
-      "client_norm": 1280,
+      "client_norm": 1274,
       "ext": 3,
-      "names": 495,
+      "names": 494,
       "parse_renamed": 60,
       "parse_capped": 285,
       "offshore_live": 130,
@@ -1932,9 +1933,9 @@
       "file": "tvbox-network.json",
       "keys": 8,
       "content_dup": 1,
-      "client_norm": 988,
+      "client_norm": 986,
       "ext": 2,
-      "names": 64,
+      "names": 63,
       "parse_renamed": 60,
       "parse_capped": 305,
       "offshore_live": 130,
@@ -1943,27 +1944,19 @@
   ],
   "regression": {
     "ran": true,
-    "passed": false,
-    "ok": 106,
+    "passed": true,
+    "ok": 107,
     "total": 107,
-    "failed": 1,
-    "hard_failed": [
-      "B86"
-    ],
-    "failed_checks": [
-      {
-        "id": "B86",
-        "title": "按两域名兜底清同源变体，保留 csp 森林影视站与番茄站，撤掉报错名字",
-        "detail": "番茄动漫被误删"
-      }
-    ]
+    "failed": 0,
+    "hard_failed": [],
+    "failed_checks": []
   },
   "live": {
     "ran": true,
-    "henan_playable": 74,
-    "henan_probed": 748,
-    "henan_main": 55,
-    "list_lines": 23,
+    "henan_playable": 72,
+    "henan_probed": 750,
+    "henan_main": 54,
+    "list_lines": 22,
     "list_exists": true,
     "list_txt_exists": true,
     "merged_channels": null,
@@ -1975,19 +1968,29 @@
     "shells": [],
     "henan_sources": [
       {
+        "name": "dickens0904/crab-tv-live merged",
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/dickens0904/crab-tv-live/main/merged.m3u",
+        "ok": 11
+      },
+      {
+        "name": "dickens0904/crab-tv-live merged_all",
+        "url": "https://ghfast.top/https://raw.githubusercontent.com/dickens0904/crab-tv-live/main/merged_all.m3u",
+        "ok": 11
+      },
+      {
+        "name": "anbola/tvbox pool",
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/anbola/tvbox/main/lives/pool.m3u",
+        "ok": 11
+      },
+      {
         "name": "游魂",
         "url": "https://www.iyouhun.com/tv/zb",
-        "ok": 11
+        "ok": 10
       },
       {
-        "name": "王子直播",
-        "url": "https://gitee.com/g1753462733/zb/raw/main/itvlist.txt",
-        "ok": 11
-      },
-      {
-        "name": "全网聚合·高清",
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-kaige.m3u",
-        "ok": 11
+        "name": "dickens0904/crab-tv-live 蟹老板tv(直播)",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dickens0904/crab-tv-live/main/蟹老板tv(直播).m3u",
+        "ok": 10
       },
       {
         "name": "电视直播",
@@ -1995,32 +1998,22 @@
         "ok": 9
       },
       {
-        "name": "luanmuc/tv-live pack-cctv-satellite",
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/luanmuc/tv-live/main/core/data/src/main/assets/sources/pack-cctv-satellite.m3u",
+        "name": "王子直播",
+        "url": "https://gitee.com/g1753462733/zb/raw/main/itvlist.txt",
         "ok": 9
-      },
-      {
-        "name": "anbola/tvbox pool",
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/anbola/tvbox/main/lives/pool.m3u",
-        "ok": 9
-      },
-      {
-        "name": "全部频道·聚合",
-        "url": "https://ghfast.top/https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-all.m3u",
-        "ok": 8
       },
       {
         "name": "应该能看",
         "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
-        "ok": 7
+        "ok": 8
       }
     ],
     "blocklist": 1,
     "source_health": {
       "tested": 114,
       "ok": 5,
-      "partial": 72,
-      "dead": 36,
+      "partial": 73,
+      "dead": 35,
       "badlist": 6,
       "unknown": 110,
       "dead_streak_ready": 0,
@@ -2034,37 +2027,31 @@
     "discover": {
       "ran": true,
       "adopted": 40,
-      "tested": 92,
-      "pool": 92,
-      "new": 10,
+      "tested": 136,
+      "pool": 136,
+      "new": 25,
       "fresh_days": 3,
       "channels": {
-        "已采纳复测": 39,
-        "GitHub 活跃仓库": 1
+        "已采纳复测": 35,
+        "GitHub 活跃仓库": 4,
+        "GitHub 代码搜索": 1
       },
       "offsite": {
         "web_pages": 5,
         "web_links": 20,
         "web_failed": 0,
-        "bili_items": 40,
-        "bili_links": 3,
+        "bili_items": 80,
+        "bili_links": 12,
         "bili_pan": 0,
         "adopted": 0
       },
       "top": [
         {
           "name": "WangMCweijia/m3u-auto·2",
-          "url": "https://raw.githubusercontent.com/WangMCweijia/m3u-auto/main/out/live.m3u",
+          "url": "https://raw.githubusercontent.com/WangMCweijia/m3u-auto/main/out/live.txt",
           "rate": 0.773,
-          "chans": 807,
+          "chans": 493,
           "henan": 1
-        },
-        {
-          "name": "lsx9988/my-tvbox-cfg cctv_live",
-          "url": "https://raw.githubusercontent.com/lsx9988/my-tvbox-cfg/main/output/cctv_live.txt",
-          "rate": 0.864,
-          "chans": 152,
-          "henan": 2
         },
         {
           "name": "best-fan/iptv-sources cn_all_status",
@@ -2074,10 +2061,24 @@
           "henan": 2
         },
         {
+          "name": "Inliang/tvbox live-all",
+          "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-all.m3u",
+          "rate": 0.565,
+          "chans": 1382,
+          "henan": 3
+        },
+        {
           "name": "Inliang/tvbox live-kaige",
           "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-kaige.m3u",
           "rate": 0.739,
           "chans": 684,
+          "henan": 3
+        },
+        {
+          "name": "Inliang/tvbox live-fast",
+          "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/live-fast.m3u",
+          "rate": 0.565,
+          "chans": 981,
           "henan": 3
         },
         {
@@ -2088,11 +2089,11 @@
           "henan": 1
         },
         {
-          "name": "WangMCweijia/m3u-auto",
-          "url": "https://raw.githubusercontent.com/WangMCweijia/m3u-auto/main/out/live.txt",
-          "rate": 0.682,
-          "chans": 498,
-          "henan": 1
+          "name": "dickens0904/crab-tv-live 蟹老板tv(直播)",
+          "url": "https://raw.githubusercontent.com/dickens0904/crab-tv-live/main/蟹老板tv(直播).m3u",
+          "rate": 0.478,
+          "chans": 2765,
+          "henan": 3
         },
         {
           "name": "aa3151036158/tvbox-config",
@@ -2100,25 +2101,18 @@
           "rate": 0.696,
           "chans": 651,
           "henan": 3
-        },
-        {
-          "name": "best-fan/iptv-sources cn_province",
-          "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_province.m3u8",
-          "rate": 0.826,
-          "chans": 243,
-          "henan": 2
         }
       ]
     },
     "sites": {
       "ran": true,
-      "total": 4439,
-      "detected": 397,
+      "total": 4437,
+      "detected": 394,
       "checked": 200,
-      "alive": 40,
-      "dead": 48,
-      "unreachable": 19,
-      "spider": 90,
+      "alive": 34,
+      "dead": 43,
+      "unreachable": 29,
+      "spider": 91,
       "by_kind": {
         "cms": {
           "sites": 3,
@@ -2127,18 +2121,18 @@
         },
         "csp": {
           "sites": 192,
-          "alive": 37,
-          "dead": 46
-        },
-        "js": {
-          "sites": 4,
-          "alive": 2,
-          "dead": 2
+          "alive": 31,
+          "dead": 41
         },
         "py": {
           "sites": 1,
           "alive": 1,
           "dead": 0
+        },
+        "js": {
+          "sites": 4,
+          "alive": 2,
+          "dead": 2
         }
       },
       "lists": [],
@@ -2148,12 +2142,6 @@
           "kind": "csp",
           "detail": "返回网页",
           "target": "https://agit.ai/fantaiying/fty/raw/branch/master/ext/MTV.json"
-        },
-        {
-          "name": "玩偶 • 4K · wogg.live (2)",
-          "kind": "csp",
-          "detail": "HTTP403",
-          "target": "https://www.wogg.live"
         },
         {
           "name": "玩偶 • 4K · wogg.live (3)",
@@ -2166,6 +2154,18 @@
           "kind": "csp",
           "detail": "HTTP403",
           "target": "https://www.wogg.live"
+        },
+        {
+          "name": "玩偶 • 4K · wogg.live (2)",
+          "kind": "csp",
+          "detail": "HTTP403",
+          "target": "https://www.wogg.live"
+        },
+        {
+          "name": "[157ms|我的] ⚽叭叭┃体育",
+          "kind": "csp",
+          "detail": "返回网页",
+          "target": "https://dm.211.li/nonay"
         },
         {
           "name": "[157ms|我的] 🎮游戏┃直播",
@@ -2184,12 +2184,6 @@
           "kind": "csp",
           "detail": "返回网页",
           "target": "https://bt.muxia.fun"
-        },
-        {
-          "name": "⚽叭叭┃体育",
-          "kind": "csp",
-          "detail": "返回网页",
-          "target": "https://dm.211.li/nonay"
         }
       ]
     }
@@ -2197,13 +2191,13 @@
   "jar_health": {
     "probed": true,
     "jar_total": 138,
-    "jar_dead": 85,
-    "jar_alive_rate": 0.38405797101449274,
+    "jar_dead": 94,
+    "jar_alive_rate": 0.3188405797101449,
     "ext_total": 1696,
-    "ext_dead": 1270,
-    "jar_fail_streak": 148,
+    "ext_dead": 1242,
+    "jar_fail_streak": 152,
     "jar_fail_ge2": 52,
-    "ext_fail_streak": 3073,
+    "ext_fail_streak": 3062,
     "ext_fail_ge2": 475
   },
   "freshness": {
@@ -2211,12 +2205,12 @@
     "label": "自动更新正常",
     "hours": 0.4,
     "advice": "",
-    "page_hours": 0.00018436650435129802,
-    "config_hours": 0.37907325539324016,
+    "page_hours": 1.822438504960802e-05,
+    "config_hours": 0.37974044660727185,
     "duration": "23 分钟",
-    "generated": "2026-12-10 16:19:42 UTC",
-    "config_updated": "2026-12-10 15:56:58 UTC",
-    "generated_epoch": 1796919582,
-    "config_epoch": 1796918218
+    "generated": "2026-12-10 16:53:56 UTC",
+    "config_updated": "2026-12-10 16:31:09 UTC",
+    "generated_epoch": 1796921636,
+    "config_epoch": 1796920269
   }
 }

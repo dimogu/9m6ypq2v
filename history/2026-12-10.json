@@ -2,17 +2,17 @@
   "date": "2026-12-10",
   "env": {
     "env": "github-actions",
-    "run": "223c7f586fbd",
+    "run": "4dd8c4fc6420",
     "proxy": false,
-    "generated": "2026-12-10 16:19:40 UTC"
+    "generated": "2026-12-10 16:53:54 UTC"
   },
   "build": {
-    "sites": 4518,
-    "published": 4303,
-    "lite": 1293,
+    "sites": 4513,
+    "published": 4300,
+    "lite": 1289,
     "network": 473,
     "sources_ok": 39,
-    "observation": 3,
+    "observation": 1,
     "parses": 377,
     "parses_deduped": 600,
     "lives": 239,
@@ -26,14 +26,14 @@
       },
       {
         "tag": "qist/jsm",
-        "added": 122,
+        "added": 118,
         "dup": 14,
         "note": "ok"
       },
       {
         "tag": "qist/ds",
         "added": 1,
-        "dup": 136,
+        "dup": 132,
         "note": "ok"
       },
       {
@@ -242,7 +242,7 @@
       },
       {
         "tag": "vod-manual-xiaosa",
-        "added": 94,
+        "added": 93,
         "dup": 0,
         "note": "ok"
       },
@@ -261,369 +261,44 @@
     ]
   },
   "home": {
-    "sites": 1782,
-    "scanned": 4303,
-    "inferred_count": 823,
+    "sites": 1822,
+    "scanned": 4300,
+    "inferred_count": 821,
     "grades": {
-      "unknown": 735,
-      "likely": 1690,
-      "fail": 1786,
+      "unknown": 733,
+      "fail": 1745,
       "ok": 82,
+      "likely": 1730,
       "classes_only": 10
     }
   },
   "play": {
-    "sampled": 139,
-    "list_rate": 0.5899,
-    "detail_rate": 0.5683,
-    "play_rate": 0.2014,
-    "play_rate_adjusted": 0.2014,
+    "sampled": 140,
+    "list_rate": 0.5857,
+    "detail_rate": 0.5643,
+    "play_rate": 0.2143,
+    "play_rate_adjusted": 0.2143,
     "play_rate_adjusted_ci": [
-      0.2014,
-      0.2014
+      0.2143,
+      0.2143
     ],
-    "search_rate": 0.4964,
-    "playable": 28,
+    "search_rate": 0.4929,
+    "playable": 30,
     "parses_alive_rate": 0.4,
     "metric_version": "2026-11-18",
     "sampled_sigs": [
-      {
-        "sig": "07395a642d1c9c08",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "5c2518ea4eb212e9",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "e747dcadde871e21",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "7bab45d8b2e6233d",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "bb3e1d19c6fb5b1c",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "0b22f158e2f01ece",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "5eaed64959bfcb48",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "35df0a44510d2cb5",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "ffeffe71ce0ac6bd",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "01cf5180cdd3cc2e",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "5df2fde6e008f4d9",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "626ab2fab20297f3",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "2468ecee0e4f54da",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "8f06c7cd494f00af",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "4b317a3923774cd1",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "02b2edc9996d7e06",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "a513837ec5fa06c0",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "787f6df4eb16f1a5",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "c25be5dd236296de",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "26bc5fa2ac1946d1",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "9bab3b2df67e8d47",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "492d482ff2ee9f0a",
-        "stratum": "home_ok",
-        "play": false
-      },
       {
         "sig": "17a8a571eba2cee3",
         "stratum": "home_ok",
         "play": false
       },
       {
-        "sig": "b2ebbbde8695b712",
+        "sig": "4b681d0e397433fb",
         "stratum": "home_ok",
         "play": false
       },
       {
-        "sig": "f4a709dea59c505d",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "92e1ec70c4ad9d06",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "8b414b2ed2b97f52",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "dfac6ce76e9291af",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "e2a3d8c81110eead",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "8130c3401be9650a",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "2f32e45304342653",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "197e01f56a640ea9",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "4f7704bf799ffb38",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "4c02396a0d8a5791",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "2bd7524f9c561941",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "6ecd4309ba4ad11c",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "6315561a2b1ab95e",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "b9cde0ac9a20bcf1",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "cbe60343fc42c80c",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "a0723201ba05943f",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "a046ab8b24a95156",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "e25d2f262ee8e7a6",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "44cdd4b3873eda56",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "a4190e81dec0b06b",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "36bcbc91279ad350",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "ba62eea35ed73f09",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "6230098f4461153a",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "318c3e53e015d8e1",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "8c0ad98802824c4d",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "7656d833e0af3635",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "fdff83f957cf4b57",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "059f8fec45d5bb61",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "15430f4ed47c1761",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "70e3100606aef077",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "c246e666adc671ca",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "717355a54688b354",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "6809c051150e2563",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "921cf5f6a9cc6ae7",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "329ed3be5d1119fa",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "84ea491b54c203b9",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "f57ddfa0a5a59655",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "a01d894917c6b55e",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "aa3f4ae0159039f9",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "23114f43cfd41679",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "65a49b18724d5dde",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "d768f4225209d895",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "2d8f2474e965c4db",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "792a6bae7496264d",
+        "sig": "bb3e1d19c6fb5b1c",
         "stratum": "home_ok",
         "play": false
       },
@@ -633,47 +308,22 @@
         "play": true
       },
       {
-        "sig": "c28f7eb331e33fa8",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "71bdd344c0f21077",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "667f72fb4e29dd16",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "96c549cde1788073",
+        "sig": "0b22f158e2f01ece",
         "stratum": "home_ok",
         "play": true
       },
       {
-        "sig": "4ed3b6c3e5dda441",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "9b0ce53804129c8e",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "18392be35c2a007c",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "8dbecbe39ae4ab3a",
+        "sig": "f57ddfa0a5a59655",
         "stratum": "home_ok",
         "play": false
       },
       {
-        "sig": "6730b9edffa1ed28",
+        "sig": "492d482ff2ee9f0a",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "921cf5f6a9cc6ae7",
         "stratum": "home_ok",
         "play": false
       },
@@ -683,8 +333,53 @@
         "play": false
       },
       {
-        "sig": "82a8ea3611f4d8ee",
-        "stratum": "other",
+        "sig": "9a314cbfb0e94def",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "9d388e62a140ef34",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "44bc7820fa3a0ac6",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "8dbecbe39ae4ab3a",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "8f06c7cd494f00af",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "f71c0ec4aaeafa40",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "02b2edc9996d7e06",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "8d2aa73302b42e54",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "9bab3b2df67e8d47",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "792a6bae7496264d",
+        "stratum": "home_ok",
         "play": false
       },
       {
@@ -693,12 +388,342 @@
         "play": false
       },
       {
-        "sig": "e37b5962414b2860",
+        "sig": "4457ac48350fa2cc",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "96c549cde1788073",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "44cdd4b3873eda56",
         "stratum": "home_ok",
         "play": false
       },
       {
-        "sig": "5e39cf978d252e29",
+        "sig": "c28f7eb331e33fa8",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "d768f4225209d895",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "e8308dac8447d297",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "4f7704bf799ffb38",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "9b0ce53804129c8e",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "5df2fde6e008f4d9",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "e747dcadde871e21",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "17e575bdec2e0319",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "36bcbc91279ad350",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "5c2518ea4eb212e9",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "01cf5180cdd3cc2e",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "b2ebbbde8695b712",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "7656d833e0af3635",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "6315561a2b1ab95e",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "507d328ba3c35336",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "318c3e53e015d8e1",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "667f72fb4e29dd16",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "100724cade0f6fce",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "8130c3401be9650a",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "ffeffe71ce0ac6bd",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "07395a642d1c9c08",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "aa3f4ae0159039f9",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "8c0ad98802824c4d",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "6211c248ecef02e1",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "a0723201ba05943f",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "92e1ec70c4ad9d06",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "70e3100606aef077",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "b9cde0ac9a20bcf1",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "84ea491b54c203b9",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "2bd7524f9c561941",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "a046ab8b24a95156",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "717355a54688b354",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "197e01f56a640ea9",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "2f32e45304342653",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "ddb48b652b30840b",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "2d8f2474e965c4db",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "ffdc0a082b68e74f",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "a513837ec5fa06c0",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "26bc5fa2ac1946d1",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "4b317a3923774cd1",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "f4a709dea59c505d",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "4c02396a0d8a5791",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "5ca17866d2b90253",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "2468ecee0e4f54da",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "71bdd344c0f21077",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "e2a3d8c81110eead",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "23114f43cfd41679",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "e9b2a08e52dbcca2",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "a3bade0d35813f1d",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "7bab45d8b2e6233d",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "a01d894917c6b55e",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "5eaed64959bfcb48",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "6230098f4461153a",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "f8d66d6dd8a2ea27",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "4af353ca2f09b8f8",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "dfac6ce76e9291af",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "8804418588f0b725",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "81d0a997e251f4a7",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "935251cbba42d76a",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "5bac5d26b3d41c09",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "6809c051150e2563",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "733d95178b9fd93b",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "35df0a44510d2cb5",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "a4190e81dec0b06b",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "2e83e2c1b7e2aa21",
         "stratum": "other",
         "play": false
       },
@@ -708,42 +733,12 @@
         "play": false
       },
       {
-        "sig": "df25e743740b6eea",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "70438a2531ad8b8d",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "8804418588f0b725",
+        "sig": "c246e666adc671ca",
         "stratum": "home_ok",
         "play": false
       },
       {
-        "sig": "4e7ebdaff56837b5",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "ffdc0a082b68e74f",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "43e6871e0db38a4c",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "6211c248ecef02e1",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "268da8e9b6312f23",
+        "sig": "559acdc54e7ec7b2",
         "stratum": "other",
         "play": false
       },
@@ -753,7 +748,192 @@
         "play": false
       },
       {
-        "sig": "100724cade0f6fce",
+        "sig": "43e6871e0db38a4c",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "4ed3b6c3e5dda441",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "89ff08bcec435641",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "6ecd4309ba4ad11c",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "2350f571f18afde5",
+        "stratum": "other",
+        "play": true
+      },
+      {
+        "sig": "3a0627f3294fd075",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "e190f5aa0ae8ee1a",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "aa769cc91f85896b",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "1db22e40763a2c57",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "e522b519353985e8",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "2ec2a75c718c6cc7",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "626ab2fab20297f3",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "fce10c9f41464641",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "74320e544218c838",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "5513987de2e4bdcb",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "7ea4f7b9e3950ce3",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "ba62eea35ed73f09",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "1ca698919d30cb6c",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "82a8ea3611f4d8ee",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "5e39cf978d252e29",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "51e572cbc6827eb3",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "15430f4ed47c1761",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "e25d2f262ee8e7a6",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "70438a2531ad8b8d",
+        "stratum": "home_ok",
+        "play": true
+      },
+      {
+        "sig": "7f9f56e53b1b3a99",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "df25e743740b6eea",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "268da8e9b6312f23",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "b0ef955562fe41f1",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "397df9bc2680c156",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "2f76e256771f549a",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "4e7ebdaff56837b5",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "76a5fa25b092f1c5",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "18392be35c2a007c",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "e37b5962414b2860",
+        "stratum": "home_ok",
+        "play": false
+      },
+      {
+        "sig": "a6152524c4c92800",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "84bd326243d13cd5",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "194f1fd8d0256b36",
+        "stratum": "other",
+        "play": false
+      },
+      {
+        "sig": "3e53ea09f39d48c8",
         "stratum": "other",
         "play": false
       },
@@ -768,187 +948,12 @@
         "play": false
       },
       {
-        "sig": "4af353ca2f09b8f8",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "84bd326243d13cd5",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "794485f06198ee88",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "5bac5d26b3d41c09",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "559acdc54e7ec7b2",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "81d0a997e251f4a7",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "3e53ea09f39d48c8",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "e190f5aa0ae8ee1a",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "51e572cbc6827eb3",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "74320e544218c838",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "2350f571f18afde5",
-        "stratum": "other",
-        "play": true
-      },
-      {
-        "sig": "7f9f56e53b1b3a99",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "2e83e2c1b7e2aa21",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "194f1fd8d0256b36",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "e8308dac8447d297",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "b0ef955562fe41f1",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "1ca698919d30cb6c",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "f8d66d6dd8a2ea27",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "a6152524c4c92800",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "9919e5173af1b264",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "4457ac48350fa2cc",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
-        "sig": "931c2b330c4c63b4",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "e522b519353985e8",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "ddb48b652b30840b",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
         "sig": "c8b8253c0173e501",
         "stratum": "other",
         "play": false
       },
       {
-        "sig": "89ff08bcec435641",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "aa769cc91f85896b",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "44bc7820fa3a0ac6",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "2ec2a75c718c6cc7",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "9a314cbfb0e94def",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "1db22e40763a2c57",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "78195f2354e7d8d1",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "17e575bdec2e0319",
-        "stratum": "home_ok",
-        "play": false
-      },
-      {
-        "sig": "2f76e256771f549a",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "733d95178b9fd93b",
-        "stratum": "home_ok",
-        "play": true
-      },
-      {
         "sig": "9cae9200dffde13d",
-        "stratum": "other",
-        "play": false
-      },
-      {
-        "sig": "8f4c542cf609e754",
         "stratum": "other",
         "play": false
       },
@@ -958,17 +963,17 @@
         "play": true
       },
       {
-        "sig": "83cfb40ff7b87832",
+        "sig": "780e815de5725768",
         "stratum": "other",
         "play": false
       },
       {
-        "sig": "7ea4f7b9e3950ce3",
-        "stratum": "home_ok",
-        "play": true
+        "sig": "8f4c542cf609e754",
+        "stratum": "other",
+        "play": false
       },
       {
-        "sig": "76a5fa25b092f1c5",
+        "sig": "83cfb40ff7b87832",
         "stratum": "other",
         "play": false
       },
@@ -986,61 +991,64 @@
     "interval_method": "cp-fpc-mc"
   },
   "play_coverage": {
-    "total_sites": 4303,
-    "cms_sites": 139,
-    "cms_share": 0.0323,
-    "sampled": 139,
+    "total_sites": 4300,
+    "cms_sites": 140,
+    "cms_share": 0.0326,
+    "sampled": 140,
     "sampled_share_of_cms": 1.0,
     "weight_covered": 1.0,
     "strata": {
       "home_ok": {
-        "population": 92,
-        "sampled": 92,
-        "playable": 27,
-        "rate": 0.2935
+        "population": 95,
+        "sampled": 95,
+        "playable": 29,
+        "rate": 0.3053
       },
       "other": {
-        "population": 47,
-        "sampled": 47,
+        "population": 45,
+        "sampled": 45,
         "playable": 1,
-        "rate": 0.0213
+        "rate": 0.0222
       }
     },
     "note": "可播率只覆盖 CMS 接口类站点，spider/jar 与 drpy 站点无法用「列表→详情→播放地址」这条链路验证；抽样按层规模比例分配，加权估计已按层规模还原，权重覆盖率见 weight_covered"
   },
   "recheck": {
     "checked": 50,
-    "revived": 24,
-    "false_kill_rate": 0.48,
+    "revived": 27,
+    "false_kill_rate": 0.54,
     "false_kill_rate_ci": [
-      0.348,
-      0.6149
+      0.404,
+      0.6703
     ],
     "revived_sigs": [
-      "929339ab0ffa420f",
-      "39bf015d3e2de38a",
-      "4521710372b56198",
-      "1ecd207c59eb5e6a",
-      "46060960b5036982",
-      "3fe81aadd6b5e0f9",
-      "b9eabe32fce2fa81",
-      "39ff965501a4e8d1",
-      "0967714cd94edbfd",
-      "3cce3b1afb796ad5",
-      "05da31e7c165ef44",
-      "7e595c131c8898c7",
-      "42a5519a16813e49",
-      "e06c5b24068b19f5",
-      "5d0af6cc69e204fc",
-      "a69513df859c3612",
-      "0c568431ff41e8db",
-      "25832c4e86adcd55",
-      "dc9ada8386184c7a",
-      "372062e7edd4c4fc",
-      "95e00382b49c1516",
-      "14e19b90c13cf6f5",
-      "cc772dba6974169d",
-      "842d41c156fef94d"
+      "d504a6bc058fbf97",
+      "404ebbfaabf2c9f0",
+      "0d8ec0e1c413a9c8",
+      "b2e4d7a0deaea391",
+      "9a314cbfb0e94def",
+      "6ba78cddbb4b73f2",
+      "100724cade0f6fce",
+      "5f1402d17191e956",
+      "b6f3fe337f97cc51",
+      "e9e1e83fbdb878e2",
+      "5f3c7a881f37caf1",
+      "cc4298304fcef83a",
+      "8f494bd54aeebf21",
+      "fd5d4a63ca730bf7",
+      "9bcc6f2967b6aa0c",
+      "a204b1067fbb1e3b",
+      "5b356e182470a604",
+      "3884b1f33437c6bb",
+      "d08a8f75f87ab05e",
+      "c40255d270b3d44d",
+      "951df7028bfaf6c9",
+      "44bc7820fa3a0ac6",
+      "6363de8edde1efb4",
+      "56dda73a40b90238",
+      "53aaf07b98996d85",
+      "3c52afe365a7c487",
+      "b4de99bb00a41fb4"
     ]
   },
   "assertions": {
@@ -1048,41 +1056,39 @@
     "failed": []
   },
   "build_status": {
-    "degraded": true,
-    "failed_steps": [
-      "regression"
-    ],
+    "degraded": false,
+    "failed_steps": [],
     "config_steps_failed": []
   },
   "sample_rates": {
-    "jar": 0.4,
-    "ext": 0.4
+    "jar": 0.35,
+    "ext": 0.35
   },
   "sample_rates_final": {
-    "jar": 0.4,
+    "jar": 0.35,
     "ext": 0.4
   },
   "sample_retry": {
     "ext": {
-      "tried": 12,
-      "rescued": 0
+      "tried": 13,
+      "rescued": 1
     },
     "jar": {
-      "tried": 12,
+      "tried": 13,
       "rescued": 0
     }
   },
   "files_sha256_16": {
-    "tvbox.json": "5005b4a784e188e2",
-    "tvbox-lite.json": "f09ba494067b8f7f",
-    "tvbox-network.json": "9130e206f86a9b6a",
-    "tvbox-home.json": "a65be2ba8e68546e",
-    "tvbox-full-homefirst.json": "5e30d2136500260b",
-    "tvbox-lite-homefirst.json": "24a31329a0d5430d",
-    "tvbox-network-homefirst.json": "00f6302061800fa2",
-    "tvbox-quality.json": "01217bfbb9192ead",
-    "tvbox-quality-nojar.json": "353b8f7bc22a7655",
-    "tvbox-cn-fast.json": "9795306ba8454213",
-    "tvbox-stable7.json": "e6af9fc64cc4477c"
+    "tvbox.json": "0d2192433076118e",
+    "tvbox-lite.json": "ec2280c2b8fcd652",
+    "tvbox-network.json": "2bee734c227a323d",
+    "tvbox-home.json": "4b7213008e9c2305",
+    "tvbox-full-homefirst.json": "7836188b15d612ac",
+    "tvbox-lite-homefirst.json": "07a377251e61e42f",
+    "tvbox-network-homefirst.json": "b929591b5e5dc150",
+    "tvbox-quality.json": "95b437aea5c58a91",
+    "tvbox-quality-nojar.json": "b21c8211bfb595e1",
+    "tvbox-cn-fast.json": "19f8ac20c655e1a8",
+    "tvbox-stable7.json": "8a05b2430b0ed4f7"
   }
 }
