@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "env": {
     "env": "github-actions",
-    "run": "4dd8c4fc6420",
+    "run": "b6c589c1b555",
     "proxy": false,
-    "generated": "2026-12-10 16:53:53 UTC"
+    "generated": "2026-12-11 01:58:37 UTC"
   },
   "passed": true,
-  "total": 107,
-  "ok": 107,
+  "total": 108,
+  "ok": 108,
   "failed": 0,
   "skipped": 0,
   "hard_failed": [],
@@ -55,7 +55,7 @@
       "origin": "第六轮：图片被当 spider jar（352 站）",
       "title": "jar 不得指向确认是图片 / 网页的地址",
       "ok": true,
-      "detail": "0 个确认非 jar 的地址（3558 个媒体后缀的地址已核实内容是 jar）",
+      "detail": "0 个确认非 jar 的地址（3947 个媒体后缀的地址已核实内容是 jar）",
       "critical": true
     },
     {
@@ -253,7 +253,7 @@
       "origin": "每日保险丝结果",
       "title": "当日回归断言已通过",
       "ok": true,
-      "detail": "date=2026-12-10 / passed=True，49 项检查，失败 []",
+      "detail": "date=2026-12-11 / passed=True，50 项检查，失败 []",
       "critical": true
     },
     {
@@ -289,7 +289,7 @@
       "origin": "每轮交付前的基础检查",
       "title": "全部 scripts/*.py 可编译",
       "ok": true,
-      "detail": "44 个脚本全部编译通过",
+      "detail": "45 个脚本全部编译通过",
       "critical": true
     },
     {
@@ -298,7 +298,7 @@
       "origin": "本轮：tag 复用时指针 commit 写成当前 HEAD、与不可变 tag 不一致",
       "title": "stable.json 的 commit 指向 tag 实际提交",
       "ok": true,
-      "detail": "tag=stable-20261210 / 指针 commit=d0f075fafc / tag 实际=d0f075fafc",
+      "detail": "tag=stable-20261211 / 指针 commit=63a4b1cf33 / tag 实际=63a4b1cf33",
       "critical": true
     },
     {
@@ -791,9 +791,9 @@
       "id": "B70",
       "group": "构建链路",
       "origin": "2026-11-17 电视分类栏出现空白类目（父级栏目无片）与「伦理片」标签；CK资源 为成人站点；换首页到 66-360* 空白复现",
-      "title": "首站全类目实测 0 部摘除 + 其余前排站只探父级 + 分类名只屏蔽伦理 + CK 名字/域名拉黑",
+      "title": "首站全类目实测 0 部摘除 + 其余前排站只探父级 + 标签层维持原口径 + 线路层 12-11 起命中即整条删除（守卫 + 动态黑名单，无类目豁免）+ CK 名字/域名拉黑",
       "ok": true,
-      "detail": "分类只摘伦理片、前 30 站剔空父级（首站全类目）、CK 整条拉黑",
+      "detail": "标签层维持原口径 + 前 30 站剔空父级 + 线路层命中即整条删 + CK 整条拉黑",
       "critical": true
     },
     {
@@ -902,6 +902,15 @@
       "title": "排序侧把非置顶的同名普通站挪到第 10 位之后；断言门槛不动，真多顶仍拦",
       "ok": true,
       "detail": "同名普通站挪出前 10、不删站、无冲突零影响、真多顶不掩盖",
+      "critical": true
+    },
+    {
+      "id": "B91",
+      "group": "构建链路",
+      "origin": "2026-12-11 用户要求：目前和以后的线路持续检测，发现成人分类即整条删除拉黑；为避免本地碰到敏感词，检测与词表都不放本地",
+      "title": "远程词表由仓库 Variables 注入 + 未配置安全降级 + 命中源写入只入库不发布的黑名单 + build 聚合阶段整条拦住 + B70 同步改判无类目豁免",
+      "ok": true,
+      "detail": "零明文词表 + 未配置安全降级 + 命中整条删除并拉黑",
       "critical": true
     },
     {
