@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "env": {
     "env": "github-actions",
-    "run": "b6c589c1b555",
+    "run": "1297117364b1",
     "proxy": false,
-    "generated": "2026-12-11 01:58:37 UTC"
+    "generated": "2026-12-12 11:03:41 UTC"
   },
   "source": "github-actions",
-  "run": "b6c589c1b555",
-  "trigger": "manual",
+  "run": "1297117364b1",
+  "trigger": "schedule",
   "steps": {
     "audit": "success",
     "vod_discover": "success",
